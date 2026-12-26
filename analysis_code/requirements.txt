@@ -1,0 +1,11 @@
+# Core analysis (all non-torch stages) -- versions the authoring sandbox ran the unit tests / synthetic E2E with:
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.3
+matplotlib>=3.7
+# Torch stages (02, 04, 05-A, 09, 13, eval_dataset5): NOT importable in the authoring sandbox -> run tests/torch_smoke.py first.
+torch>=2.1
+transformers>=4.41,<5      # TrainingArguments(eval_strategy=...), save_only_model + load_best_model_at_end
+accelerate>=0.26
+# Optional / D5 only (setup_dataset5.sh installs them): fair-esm, tmtools, requests, biopython

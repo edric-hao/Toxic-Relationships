@@ -1,0 +1,23 @@
+{
+  "clustering": "mmseqs2 30% id, cov 0.5",
+  "seed": 0,
+  "total": 1812,
+  "train": {
+    "n": 1269,
+    "frac": 0.7003,
+    "pos": 583,
+    "pos_frac": 0.4594
+  },
+  "val": {
+    "n": 272,
+    "frac": 0.1501,
+    "pos": 125,
+    "pos_frac": 0.4596
+  },
+  "test": {
+    "n": 271,
+    "frac": 0.1496,
+    "pos": 124,
+    "pos_frac": 0.4576
+  }
+}

@@ -1,0 +1,4 @@
+nohup: ignoring input
+rows to check: 205
+Swiss-Prot entries: 576073
+{'checked': 205, 'matched': 157, 'unmatched': 48, 'flagged_toxin_or_virulence': 0}

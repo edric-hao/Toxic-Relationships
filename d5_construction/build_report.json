@@ -1,0 +1,43 @@
+{
+  "n_final": 92,
+  "n_parents": 10,
+  "per_parent": {
+    "1DLC": 10,
+    "1GWY": 10,
+    "1IAZ": 10,
+    "1PFO": 10,
+    "1QOY": 10,
+    "2WCD": 10,
+    "3LIM": 10,
+    "4CDB": 10,
+    "6MYI": 10,
+    "4MJT": 2
+  },
+  "thresholds": {
+    "d1_dir": "data/splits/pft",
+    "output_dir": "data/raw/dataset5",
+    "output_csv": "data/splits/dataset5/stress_test.csv",
+    "n_seqs_per_parent": 200,
+    "max_per_parent": 10,
+    "temperature": null,
+    "temps": [
+      0.5,
+      0.7,
+      1.0
+    ],
+    "pilot_parents": 5,
+    "pilot_n": 8,
+    "max_resolution_xray": 3.5,
+    "max_resolution_em": 4.0,
+    "blast_toxin_evalue": 0.001,
+    "max_identity": 0.25,
+    "no_novelty_filter": true,
+    "fold_per_parent": 12,
+    "min_tm": 0.5,
+    "min_plddt": 70.0,
+    "seed": 42,
+    "step": 5,
+    "proteinmpnn_path": "ProteinMPNN",
+    "uniprot_toxin_db": "data/raw/uniprot_toxin_seqs.fasta"
+  }
+}

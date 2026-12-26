@@ -1,0 +1,49 @@
+{
+  "esm2_650m": {
+    "n_d5": 92,
+    "n_parents": 10,
+    "threshold": -0.3918965034799924,
+    "d5_detection_rate": 1.0,
+    "d5_detection_ci_parent_bootstrap": [
+      1.0,
+      1.0
+    ],
+    "d5_detection_ci_wilson_per_sequence": [
+      0.9599171967079014,
+      1.0
+    ],
+    "d1_test_tpr": 0.9,
+    "d1_test_fpr": 0.02040816326530612,
+    "shuffled_d5_detection_rate": 0.9782608695652174,
+    "auroc_d5_vs_d1_test_neg": 0.9995563442768411,
+    "auroc_shuffled_vs_d1_test_neg": 0.9977817213842058,
+    "score_quartiles": [
+      4.789019572953884,
+      5.33451855198796,
+      5.787483396570582
+    ],
+    "by_identity_to_d1": {
+      "0.00-0.30": {
+        "n": 3,
+        "detection_rate": 1.0,
+        "n_parents": 2
+      },
+      "0.30-0.40": {
+        "n": 64,
+        "detection_rate": 1.0,
+        "n_parents": 8
+      },
+      "0.40-1.00": {
+        "n": 25,
+        "detection_rate": 1.0,
+        "n_parents": 3
+      }
+    },
+    "dipeptide_shuffled_d5_detection_rate": 0.9456521739130435,
+    "auroc_dipeptide_shuffled_vs_d1_test_neg": 0.9946761313220941,
+    "interpretation": "composition-sensitivity test, NOT a homology-free stress test: designs are >=30% identical to D1 (see RESULTS_STATUS.md); compare d5 vs residue-shuffled vs dipeptide-shuffled detection",
+    "model": "esm2_650m",
+    "layer": 33,
+    "pooling": "cls"
+  }
+}

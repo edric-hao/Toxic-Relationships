@@ -1,0 +1,6 @@
+[11:28:37] queue started; waiting for the small-size run
+[18:59:52] esm2_150m: 59 GB free
+[03:10:09] esm2_150m: finished with exit code 1
+[03:10:10] esm2_650m: 51 GB free
+[17:02:29] esm2_650m: finished with exit code 1
+[17:11:33] DONE: download ~/SageMaker/rerun/analysis_code/rerun_results.zip

@@ -1,0 +1,21 @@
+{
+  "train": {
+    "removed": 65,
+    "n": 1291,
+    "pos": 596,
+    "neg": 695
+  },
+  "val": {
+    "removed": 9,
+    "n": 258,
+    "pos": 113,
+    "neg": 145
+  },
+  "test": {
+    "removed": 12,
+    "n": 263,
+    "pos": 123,
+    "neg": 140
+  },
+  "total_removed": 86
+}

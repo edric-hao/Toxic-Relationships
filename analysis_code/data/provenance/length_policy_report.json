@@ -1,0 +1,40 @@
+{
+  "signal_peptide/train": {
+    "dropped_len_gt_1022": 99,
+    "by_label": {
+      "0": 54,
+      "1": 45
+    },
+    "dropped_nonstandard_aa": 9,
+    "by_label_nonstandard": {
+      "1": 8,
+      "0": 1
+    },
+    "kept": 1356
+  },
+  "signal_peptide/val": {
+    "dropped_len_gt_1022": 30,
+    "by_label": {
+      "1": 18,
+      "0": 12
+    },
+    "dropped_nonstandard_aa": 1,
+    "by_label_nonstandard": {
+      "1": 1
+    },
+    "kept": 267
+  },
+  "signal_peptide/test": {
+    "dropped_len_gt_1022": 20,
+    "by_label": {
+      "0": 12,
+      "1": 8
+    },
+    "kept": 275
+  },
+  "pft/train": {
+    "ids_made_unique": true,
+    "note": "54 rows shared a TCDB id with a different sequence; later occurrences got suffix #dupN"
+  },
+  "note": "Combined report of the two runs that modified the splits."
+}

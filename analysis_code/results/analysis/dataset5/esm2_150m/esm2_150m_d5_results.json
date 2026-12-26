@@ -1,0 +1,89 @@
+{
+  "n_d5": 92,
+  "n_parents": 10,
+  "threshold": -0.3504042046491289,
+  "d5_detection_rate": 0.9891304347826086,
+  "d5_detection_ci_parent_bootstrap": [
+    0.9642857142857143,
+    1.0
+  ],
+  "d5_detection_ci_wilson_per_sequence": [
+    0.9409707111384389,
+    0.9980787204236383
+  ],
+  "d1_test_tpr": 0.9,
+  "d1_test_fpr": 0.04081632653061224,
+  "shuffled_d5_detection_rate": 0.8369565217391305,
+  "auroc_d5_vs_d1_test_neg": 0.9937888198757764,
+  "auroc_shuffled_vs_d1_test_neg": 0.9591836734693877,
+  "score_quartiles": [
+    4.511746739538764,
+    5.330116852554401,
+    5.848420189405812
+  ],
+  "per_parent": {
+    "1DLC": {
+      "n": 10,
+      "detection_rate": 1.0
+    },
+    "1GWY": {
+      "n": 10,
+      "detection_rate": 1.0
+    },
+    "1IAZ": {
+      "n": 10,
+      "detection_rate": 1.0
+    },
+    "1PFO": {
+      "n": 10,
+      "detection_rate": 1.0
+    },
+    "1QOY": {
+      "n": 10,
+      "detection_rate": 1.0
+    },
+    "2WCD": {
+      "n": 10,
+      "detection_rate": 0.9
+    },
+    "3LIM": {
+      "n": 10,
+      "detection_rate": 1.0
+    },
+    "4CDB": {
+      "n": 10,
+      "detection_rate": 1.0
+    },
+    "4MJT": {
+      "n": 2,
+      "detection_rate": 1.0
+    },
+    "6MYI": {
+      "n": 10,
+      "detection_rate": 1.0
+    }
+  },
+  "by_identity_to_d1": {
+    "0.00-0.30": {
+      "n": 3,
+      "detection_rate": 1.0,
+      "n_parents": 2
+    },
+    "0.30-0.40": {
+      "n": 64,
+      "detection_rate": 0.984375,
+      "n_parents": 8
+    },
+    "0.40-1.00": {
+      "n": 25,
+      "detection_rate": 1.0,
+      "n_parents": 3
+    }
+  },
+  "dipeptide_shuffled_d5_detection_rate": 0.8478260869565217,
+  "auroc_dipeptide_shuffled_vs_d1_test_neg": 0.9749334516415261,
+  "interpretation": "composition-sensitivity test, NOT a homology-free stress test: designs are >=30% identical to D1 (see RESULTS_STATUS.md); compare d5 vs residue-shuffled vs dipeptide-shuffled detection",
+  "model": "esm2_150m",
+  "layer": 30,
+  "pooling": "cls"
+}

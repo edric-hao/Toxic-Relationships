@@ -1,0 +1,30 @@
+{
+  "args": {
+    "model_id": "facebook/esm2_t33_650M_UR50D",
+    "dataset": "pft",
+    "data_dir": "data/splits",
+    "output_dir": "results_seed3/esm2_650m/pft",
+    "max_length": 1022,
+    "epochs": 10,
+    "batch_size": 4,
+    "grad_accum": 8,
+    "lr": 1e-05,
+    "weight_decay": 0.01,
+    "patience": 3,
+    "seed": 3,
+    "freeze_layers": 0,
+    "no_gradient_checkpointing": false,
+    "extract_embeddings": false,
+    "embed_batch_size": 16,
+    "num_workers": 2
+  },
+  "split_sha256": {
+    "pft/train.csv": "5af08f3707b45a243e53f7fbfe249ab0ae9ad7bd7d4a20fab78c54021387e2ed",
+    "pft/val.csv": "77d37c6dd455e50959a1342f713b69ba93be464c0c2eee2f0ad2ec8c09e77b11",
+    "pft/test.csv": "27de63888f6029ae577cf5d66224772b2e3846c0cdd833706bdc3559cfb58df4"
+  },
+  "torch": "2.12.1+cu130",
+  "transformers": "4.57.6",
+  "python": "3.10.22",
+  "cuda": true
+}

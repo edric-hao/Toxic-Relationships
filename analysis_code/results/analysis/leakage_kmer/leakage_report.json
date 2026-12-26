@@ -1,0 +1,33 @@
+{
+  "within_dataset_test_rows_similar_to_train_or_val": {
+    "peptide_tox": 493
+  },
+  "within_dataset_fraction": {
+    "pft": 0.0,
+    "virulence": 0.0,
+    "peptide_tox": 0.43783303730017764,
+    "signal_peptide": 0.0
+  },
+  "cross_pair_excluded_test_rows": {
+    "pft->peptide_tox": 3,
+    "pft->signal_peptide": 1,
+    "peptide_tox->pft": 1,
+    "virulence->peptide_tox": 3,
+    "virulence->signal_peptide": 1,
+    "peptide_tox->virulence": 6,
+    "signal_peptide->virulence": 1,
+    "peptide_tox->signal_peptide": 15,
+    "signal_peptide->peptide_tox": 16
+  },
+  "n_test": {
+    "pft": 99,
+    "virulence": 274,
+    "peptide_tox": 1126,
+    "signal_peptide": 271
+  },
+  "method": "kmer",
+  "params": {
+    "k": 5,
+    "frac": 0.3
+  }
+}

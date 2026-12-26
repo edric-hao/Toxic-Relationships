@@ -1,0 +1,1857 @@
+{
+ "model": "esm2_650m",
+ "pooling": "mean",
+ "selected_layer": {
+  "pft": 22,
+  "virulence": 20,
+  "peptide_tox_hom": 14,
+  "signal_peptide": 8,
+  "c_sp_masked": 20,
+  "c_secreted": 20,
+  "c_channel": 22,
+  "c_enzyme": 32,
+  "c_hormone": 9
+ },
+ "probes": {
+  "pft": {
+   "n_test": 99,
+   "n_pos": 50,
+   "n_clusters_test": 99,
+   "mm": {
+    "auroc": 0.9489795918367347,
+    "cluster_ci95": [
+     0.8963467121027353,
+     0.9838672383847156
+    ]
+   },
+   "lr": {
+    "auroc": 0.9644897959183674,
+    "cluster_ci95": [
+     0.924140544375645,
+     0.9917249371720249
+    ]
+   },
+   "mlp": {
+    "auroc": 0.9685714285714285,
+    "cluster_ci95": [
+     0.9390329218106995,
+     0.9933727794404328
+    ]
+   }
+  },
+  "virulence": {
+   "n_test": 274,
+   "n_pos": 141,
+   "n_clusters_test": 274,
+   "mm": {
+    "auroc": 0.7107129525942517,
+    "cluster_ci95": [
+     0.6521648322859189,
+     0.7714867989569802
+    ]
+   },
+   "lr": {
+    "auroc": 0.7952327627579588,
+    "cluster_ci95": [
+     0.7441676714871073,
+     0.8455693740526985
+    ]
+   },
+   "mlp": {
+    "auroc": 0.8424252119660854,
+    "cluster_ci95": [
+     0.7933786583265356,
+     0.8825027995520717
+    ]
+   }
+  },
+  "peptide_tox_hom": {
+   "n_test": 1126,
+   "n_pos": 320,
+   "n_clusters_test": 759,
+   "mm": {
+    "auroc": 0.8087740384615385,
+    "cluster_ci95": [
+     0.7174245615271919,
+     0.8875031709850241
+    ]
+   },
+   "lr": {
+    "auroc": 0.8664198200992557,
+    "cluster_ci95": [
+     0.7910305879502284,
+     0.9263888114043448
+    ]
+   },
+   "mlp": {
+    "auroc": 0.8784312965260546,
+    "cluster_ci95": [
+     0.7882824769784432,
+     0.9403660700662394
+    ]
+   }
+  },
+  "signal_peptide": {
+   "n_test": 271,
+   "n_pos": 124,
+   "n_clusters_test": 271,
+   "mm": {
+    "auroc": 0.9820057055080096,
+    "cluster_ci95": [
+     0.9688407466651778,
+     0.9931821522676963
+    ]
+   },
+   "lr": {
+    "auroc": 0.998847926267281,
+    "cluster_ci95": [
+     0.9961215963681549,
+     1.0
+    ]
+   },
+   "mlp": {
+    "auroc": 0.9967083607636603,
+    "cluster_ci95": [
+     0.9916310601848883,
+     0.9997258703304566
+    ]
+   }
+  },
+  "c_sp_masked": {
+   "n_test": 262,
+   "n_pos": 120,
+   "n_clusters_test": 262,
+   "mm": {
+    "auroc": 0.9670774647887324,
+    "cluster_ci95": [
+     0.945428981803666,
+     0.983308091556123
+    ]
+   },
+   "lr": {
+    "auroc": 0.9674295774647887,
+    "cluster_ci95": [
+     0.9462033121916843,
+     0.986898419203747
+    ]
+   },
+   "mlp": {
+    "auroc": 0.9663145539906104,
+    "cluster_ci95": [
+     0.9422753095964064,
+     0.9875293456115849
+    ]
+   }
+  },
+  "c_secreted": {
+   "n_test": 240,
+   "n_pos": 120,
+   "n_clusters_test": 184,
+   "mm": {
+    "auroc": 0.9739583333333334,
+    "cluster_ci95": [
+     0.9543600551697773,
+     0.9907585505217532
+    ]
+   },
+   "lr": {
+    "auroc": 0.9801388888888888,
+    "cluster_ci95": [
+     0.9497194364147642,
+     0.997954136189113
+    ]
+   },
+   "mlp": {
+    "auroc": 0.9830555555555556,
+    "cluster_ci95": [
+     0.9650709547438062,
+     0.9940583668999255
+    ]
+   }
+  },
+  "c_channel": {
+   "n_test": 157,
+   "n_pos": 103,
+   "n_clusters_test": 110,
+   "mm": {
+    "auroc": 1.0,
+    "cluster_ci95": [
+     0.9999999999999999,
+     1.0
+    ]
+   },
+   "lr": {
+    "auroc": 0.9951456310679612,
+    "cluster_ci95": [
+     0.983828125,
+     1.0
+    ]
+   },
+   "mlp": {
+    "auroc": 0.9800431499460626,
+    "cluster_ci95": [
+     0.9530110426296867,
+     0.992656109987558
+    ]
+   }
+  },
+  "c_enzyme": {
+   "n_test": 285,
+   "n_pos": 143,
+   "n_clusters_test": 224,
+   "mm": {
+    "auroc": 0.81143504382941,
+    "cluster_ci95": [
+     0.7358714369640809,
+     0.8653049808429119
+    ]
+   },
+   "lr": {
+    "auroc": 0.9060868708756032,
+    "cluster_ci95": [
+     0.8633153559665656,
+     0.9402205877416756
+    ]
+   },
+   "mlp": {
+    "auroc": 0.955924357332808,
+    "cluster_ci95": [
+     0.9215012696241616,
+     0.9750013123687631
+    ]
+   }
+  },
+  "c_hormone": {
+   "n_test": 71,
+   "n_pos": 41,
+   "n_clusters_test": 48,
+   "mm": {
+    "auroc": 0.875609756097561,
+    "cluster_ci95": [
+     0.743800169245648,
+     0.9798694541670607
+    ]
+   },
+   "lr": {
+    "auroc": 0.9504065040650407,
+    "cluster_ci95": [
+     0.8727868716931216,
+     1.0
+    ]
+   },
+   "mlp": {
+    "auroc": 0.891869918699187,
+    "cluster_ci95": [
+     0.7773526492594289,
+     0.9879379866518354
+    ]
+   }
+  }
+ },
+ "transfer": {
+  "pairs": {
+   "pft->virulence": {
+    "auroc_signed": 0.6298725537247374,
+    "auroc_polarity_free": 0.6298725537247374,
+    "n_eval": 274,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.5565355398562497,
+     0.6902620647945261
+    ],
+    "p_two_sided_vs_perm_null": 0.11344327836081959,
+    "null_sd": 0.08400071605605741,
+    "p_holm": 1.0,
+    "q_bh": 0.40839580209895054
+   },
+   "pft->peptide_tox_hom": {
+    "auroc_signed": 0.6077382017315276,
+    "auroc_polarity_free": 0.6077382017315276,
+    "n_eval": 1125,
+    "n_excluded_similar": 1,
+    "cluster_ci95": [
+     0.5030077871760753,
+     0.6864399758647908
+    ],
+    "p_two_sided_vs_perm_null": 0.6856571714142928,
+    "null_sd": 0.1704157074330097,
+    "p_holm": 1.0,
+    "q_bh": 0.8697720105464509
+   },
+   "pft->signal_peptide": {
+    "auroc_signed": 0.5388529395498037,
+    "auroc_polarity_free": 0.5388529395498037,
+    "n_eval": 270,
+    "n_excluded_similar": 1,
+    "cluster_ci95": [
+     0.4692205819112714,
+     0.6134392984677314
+    ],
+    "p_two_sided_vs_perm_null": 0.848575712143928,
+    "null_sd": 0.18791861371387264,
+    "p_holm": 1.0,
+    "q_bh": 0.9355322338830585
+   },
+   "pft->c_sp_masked": {
+    "auroc_signed": 0.6102684482966173,
+    "auroc_polarity_free": 0.6102684482966173,
+    "n_eval": 259,
+    "n_excluded_similar": 3,
+    "cluster_ci95": [
+     0.53995137089292,
+     0.6733997300530077
+    ],
+    "p_two_sided_vs_perm_null": 0.543728135932034,
+    "null_sd": 0.1670150041219693,
+    "p_holm": 1.0,
+    "q_bh": 0.7989474650429887
+   },
+   "pft->c_secreted": {
+    "auroc_signed": 0.8663888888888889,
+    "auroc_polarity_free": 0.8663888888888889,
+    "n_eval": 240,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.8013656546116561,
+     0.9211976582051611
+    ],
+    "p_two_sided_vs_perm_null": 0.07096451774112944,
+    "null_sd": 0.24782929473352044,
+    "p_holm": 1.0,
+    "q_bh": 0.33865420231060944
+   },
+   "pft->c_channel": {
+    "auroc_signed": 0.42973939703628006,
+    "auroc_polarity_free": 0.5702606029637199,
+    "n_eval": 122,
+    "n_excluded_similar": 35,
+    "cluster_ci95": [
+     0.26069823399081665,
+     0.6451264365939661
+    ],
+    "p_two_sided_vs_perm_null": 0.9080459770114943,
+    "null_sd": 0.3430460249767944,
+    "p_holm": 1.0,
+    "q_bh": 0.9593513102603629
+   },
+   "pft->c_enzyme": {
+    "auroc_signed": 0.731951147444105,
+    "auroc_polarity_free": 0.731951147444105,
+    "n_eval": 285,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.6527216462718815,
+     0.7937399239550871
+    ],
+    "p_two_sided_vs_perm_null": 0.07746126936531735,
+    "null_sd": 0.13757288934097098,
+    "p_holm": 1.0,
+    "q_bh": 0.33865420231060944
+   },
+   "pft->c_hormone": {
+    "auroc_signed": 0.3959349593495935,
+    "auroc_polarity_free": 0.6040650406504064,
+    "n_eval": 71,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.21916016406562625,
+     0.6031758251052526
+    ],
+    "p_two_sided_vs_perm_null": 0.5742128935532234,
+    "null_sd": 0.1569047284308305,
+    "p_holm": 1.0,
+    "q_bh": 0.8106534967810213
+   },
+   "virulence->pft": {
+    "auroc_signed": 0.8183673469387756,
+    "auroc_polarity_free": 0.8183673469387756,
+    "n_eval": 99,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.7285287644891664,
+     0.9001333059885153
+    ],
+    "p_two_sided_vs_perm_null": 0.06596701649175413,
+    "null_sd": 0.17966047339147892,
+    "p_holm": 1.0,
+    "q_bh": 0.33865420231060944
+   },
+   "virulence->peptide_tox_hom": {
+    "auroc_signed": 0.48013949501246883,
+    "auroc_polarity_free": 0.5198605049875311,
+    "n_eval": 1122,
+    "n_excluded_similar": 4,
+    "cluster_ci95": [
+     0.4340398844573064,
+     0.5342885238188216
+    ],
+    "p_two_sided_vs_perm_null": 0.9460269865067467,
+    "null_sd": 0.15361028181887365,
+    "p_holm": 1.0,
+    "q_bh": 0.9593513102603629
+   },
+   "virulence->signal_peptide": {
+    "auroc_signed": 0.6616890658702506,
+    "auroc_polarity_free": 0.6616890658702506,
+    "n_eval": 270,
+    "n_excluded_similar": 1,
+    "cluster_ci95": [
+     0.6047826539531354,
+     0.7264942426971764
+    ],
+    "p_two_sided_vs_perm_null": 0.33883058470764615,
+    "null_sd": 0.16314677898140542,
+    "p_holm": 1.0,
+    "q_bh": 0.6768507638072855
+   },
+   "virulence->c_sp_masked": {
+    "auroc_signed": 0.6891939874541366,
+    "auroc_polarity_free": 0.6891939874541366,
+    "n_eval": 261,
+    "n_excluded_similar": 1,
+    "cluster_ci95": [
+     0.6345602401104933,
+     0.7529254580696797
+    ],
+    "p_two_sided_vs_perm_null": 0.2518740629685157,
+    "null_sd": 0.1589569615087019,
+    "p_holm": 1.0,
+    "q_bh": 0.6035691831503602
+   },
+   "virulence->c_secreted": {
+    "auroc_signed": 0.9547543809250216,
+    "auroc_polarity_free": 0.9547543809250216,
+    "n_eval": 236,
+    "n_excluded_similar": 4,
+    "cluster_ci95": [
+     0.9217237499612031,
+     0.9820222799343904
+    ],
+    "p_two_sided_vs_perm_null": 0.0069965017491254375,
+    "null_sd": 0.272540978722097,
+    "p_holm": 0.4827586206896552,
+    "q_bh": 0.1259370314842579
+   },
+   "virulence->c_channel": {
+    "auroc_signed": 0.020316432937792162,
+    "auroc_polarity_free": 0.9796835670622078,
+    "n_eval": 157,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.004575130992097591,
+     0.052984809422274036
+    ],
+    "p_two_sided_vs_perm_null": 0.07896051974012994,
+    "null_sd": 0.35354158194475155,
+    "p_holm": 1.0,
+    "q_bh": 0.33865420231060944
+   },
+   "virulence->c_enzyme": {
+    "auroc_signed": 0.529269366197183,
+    "auroc_polarity_free": 0.529269366197183,
+    "n_eval": 174,
+    "n_excluded_similar": 111,
+    "cluster_ci95": [
+     0.3764973119853257,
+     0.675777437716958
+    ],
+    "p_two_sided_vs_perm_null": 0.8575712143928036,
+    "null_sd": 0.1505554803806708,
+    "p_holm": 1.0,
+    "q_bh": 0.9355322338830585
+   },
+   "virulence->c_hormone": {
+    "auroc_signed": 0.6048780487804879,
+    "auroc_polarity_free": 0.6048780487804879,
+    "n_eval": 71,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.39380192191804414,
+     0.7783369503737949
+    ],
+    "p_two_sided_vs_perm_null": 0.5382308845577212,
+    "null_sd": 0.15154931323442858,
+    "p_holm": 1.0,
+    "q_bh": 0.7989474650429887
+   },
+   "peptide_tox_hom->pft": {
+    "auroc_signed": 0.6951530612244899,
+    "auroc_polarity_free": 0.6951530612244899,
+    "n_eval": 97,
+    "n_excluded_similar": 2,
+    "cluster_ci95": [
+     0.5937894728726228,
+     0.7959628090366581
+    ],
+    "p_two_sided_vs_perm_null": 0.447776111944028,
+    "null_sd": 0.19516182075389904,
+    "p_holm": 1.0,
+    "q_bh": 0.7327245468175004
+   },
+   "peptide_tox_hom->virulence": {
+    "auroc_signed": 0.6581369248035915,
+    "auroc_polarity_free": 0.6581369248035915,
+    "n_eval": 267,
+    "n_excluded_similar": 7,
+    "cluster_ci95": [
+     0.5891546846011132,
+     0.7171951746979742
+    ],
+    "p_two_sided_vs_perm_null": 0.3598200899550225,
+    "null_sd": 0.1423603274374992,
+    "p_holm": 1.0,
+    "q_bh": 0.6817643809674111
+   },
+   "peptide_tox_hom->signal_peptide": {
+    "auroc_signed": 0.8260214648842027,
+    "auroc_polarity_free": 0.8260214648842027,
+    "n_eval": 254,
+    "n_excluded_similar": 17,
+    "cluster_ci95": [
+     0.775488841213061,
+     0.8692926802214576
+    ],
+    "p_two_sided_vs_perm_null": 0.030484757621189407,
+    "null_sd": 0.1498542603462423,
+    "p_holm": 1.0,
+    "q_bh": 0.33865420231060944
+   },
+   "peptide_tox_hom->c_sp_masked": {
+    "auroc_signed": 0.7553571428571427,
+    "auroc_polarity_free": 0.7553571428571427,
+    "n_eval": 252,
+    "n_excluded_similar": 10,
+    "cluster_ci95": [
+     0.7011686546044921,
+     0.8147722421585033
+    ],
+    "p_two_sided_vs_perm_null": 0.046476761619190406,
+    "null_sd": 0.12976144144719762,
+    "p_holm": 1.0,
+    "q_bh": 0.33865420231060944
+   },
+   "peptide_tox_hom->c_secreted": {
+    "auroc_signed": 0.8444309927360775,
+    "auroc_polarity_free": 0.8444309927360775,
+    "n_eval": 230,
+    "n_excluded_similar": 10,
+    "cluster_ci95": [
+     0.7712196069899877,
+     0.9039440765891529
+    ],
+    "p_two_sided_vs_perm_null": 0.4432783608195902,
+    "null_sd": 0.3155285120904057,
+    "p_holm": 1.0,
+    "q_bh": 0.7327245468175004
+   },
+   "peptide_tox_hom->c_channel": {
+    "auroc_signed": 0.14419273642574612,
+    "auroc_polarity_free": 0.8558072635742539,
+    "n_eval": 157,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.059876038067527435,
+     0.22484617421530012
+    ],
+    "p_two_sided_vs_perm_null": 0.24587706146926536,
+    "null_sd": 0.2845952640529689,
+    "p_holm": 1.0,
+    "q_bh": 0.6035691831503602
+   },
+   "peptide_tox_hom->c_enzyme": {
+    "auroc_signed": 0.603808033385498,
+    "auroc_polarity_free": 0.603808033385498,
+    "n_eval": 250,
+    "n_excluded_similar": 35,
+    "cluster_ci95": [
+     0.5161698746182758,
+     0.6842224288016007
+    ],
+    "p_two_sided_vs_perm_null": 0.6466766616691654,
+    "null_sd": 0.13463739838316865,
+    "p_holm": 1.0,
+    "q_bh": 0.8697720105464509
+   },
+   "peptide_tox_hom->c_hormone": {
+    "auroc_signed": 0.6964285714285714,
+    "auroc_polarity_free": 0.6964285714285714,
+    "n_eval": 15,
+    "n_excluded_similar": 56,
+    "cluster_ci95": [
+     0.32728794642857145,
+     1.0
+    ],
+    "p_two_sided_vs_perm_null": 0.56071964017991,
+    "null_sd": 0.2278850352386358,
+    "p_holm": 1.0,
+    "q_bh": 0.8074362818590705
+   },
+   "signal_peptide->pft": {
+    "auroc_signed": 0.44938775510204076,
+    "auroc_polarity_free": 0.5506122448979592,
+    "n_eval": 99,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.3311627634660422,
+     0.5652601809954749
+    ],
+    "p_two_sided_vs_perm_null": 0.9385307346326837,
+    "null_sd": 0.22280388779997498,
+    "p_holm": 1.0,
+    "q_bh": 0.9593513102603629
+   },
+   "signal_peptide->virulence": {
+    "auroc_signed": 0.6252955082742317,
+    "auroc_polarity_free": 0.6252955082742317,
+    "n_eval": 273,
+    "n_excluded_similar": 1,
+    "cluster_ci95": [
+     0.5588954693065158,
+     0.6945872078845763
+    ],
+    "p_two_sided_vs_perm_null": 0.05697151424287856,
+    "null_sd": 0.06077181641923697,
+    "p_holm": 1.0,
+    "q_bh": 0.33865420231060944
+   },
+   "signal_peptide->peptide_tox_hom": {
+    "auroc_signed": 0.728647813688213,
+    "auroc_polarity_free": 0.728647813688213,
+    "n_eval": 1109,
+    "n_excluded_similar": 17,
+    "cluster_ci95": [
+     0.6372194028545339,
+     0.8107502693510471
+    ],
+    "p_two_sided_vs_perm_null": 0.07496251874062969,
+    "null_sd": 0.13364579114461736,
+    "p_holm": 1.0,
+    "q_bh": 0.33865420231060944
+   },
+   "signal_peptide->c_sp_masked": {
+    "auroc_signed": 0.8533724340175953,
+    "auroc_polarity_free": 0.8533724340175953,
+    "n_eval": 64,
+    "n_excluded_similar": 198,
+    "cluster_ci95": [
+     0.7546592191342987,
+     0.9517764493570945
+    ],
+    "p_two_sided_vs_perm_null": 0.0009995002498750624,
+    "null_sd": 0.08690656992855195,
+    "p_holm": 0.07096451774112943,
+    "q_bh": 0.035982008995502246
+   },
+   "signal_peptide->c_secreted": {
+    "auroc_signed": 0.8843055555555556,
+    "auroc_polarity_free": 0.8843055555555556,
+    "n_eval": 240,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.8204959562692719,
+     0.9359249310108378
+    ],
+    "p_two_sided_vs_perm_null": 0.020989505247376312,
+    "null_sd": 0.22014150998099766,
+    "p_holm": 1.0,
+    "q_bh": 0.3022488755622189
+   },
+   "signal_peptide->c_channel": {
+    "auroc_signed": 0.44426465300251705,
+    "auroc_polarity_free": 0.555735346997483,
+    "n_eval": 157,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.34367421827565275,
+     0.5667099529464517
+    ],
+    "p_two_sided_vs_perm_null": 0.9230384807596201,
+    "null_sd": 0.22569800777126542,
+    "p_holm": 1.0,
+    "q_bh": 0.9593513102603629
+   },
+   "signal_peptide->c_enzyme": {
+    "auroc_signed": 0.48438885058603365,
+    "auroc_polarity_free": 0.5156111494139664,
+    "n_eval": 285,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.39152590560531897,
+     0.5531864852397548
+    ],
+    "p_two_sided_vs_perm_null": 0.9155422288855573,
+    "null_sd": 0.0764456937370892,
+    "p_holm": 1.0,
+    "q_bh": 0.9593513102603629
+   },
+   "signal_peptide->c_hormone": {
+    "auroc_signed": 0.29349593495934956,
+    "auroc_polarity_free": 0.7065040650406504,
+    "n_eval": 71,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.1552329009433962,
+     0.43849431818181817
+    ],
+    "p_two_sided_vs_perm_null": 0.8015992003998001,
+    "null_sd": 0.2899781427276874,
+    "p_holm": 1.0,
+    "q_bh": 0.9152923538230885
+   },
+   "c_sp_masked->pft": {
+    "auroc_signed": 0.6293877551020408,
+    "auroc_polarity_free": 0.6293877551020408,
+    "n_eval": 99,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.5053086419753087,
+     0.7464221367602492
+    ],
+    "p_two_sided_vs_perm_null": 0.40679660169915044,
+    "null_sd": 0.14528205024046892,
+    "p_holm": 1.0,
+    "q_bh": 0.710216320411223
+   },
+   "c_sp_masked->virulence": {
+    "auroc_signed": 0.6773049645390072,
+    "auroc_polarity_free": 0.6773049645390072,
+    "n_eval": 273,
+    "n_excluded_similar": 1,
+    "cluster_ci95": [
+     0.6164617103149646,
+     0.7372758990874934
+    ],
+    "p_two_sided_vs_perm_null": 0.04247876061969016,
+    "null_sd": 0.09322478488995639,
+    "p_holm": 1.0,
+    "q_bh": 0.33865420231060944
+   },
+   "c_sp_masked->peptide_tox_hom": {
+    "auroc_signed": 0.7432116104868914,
+    "auroc_polarity_free": 0.7432116104868914,
+    "n_eval": 1121,
+    "n_excluded_similar": 5,
+    "cluster_ci95": [
+     0.6566735660831695,
+     0.8319577225805135
+    ],
+    "p_two_sided_vs_perm_null": 0.13693153423288357,
+    "null_sd": 0.17941641019308419,
+    "p_holm": 1.0,
+    "q_bh": 0.4407796101949026
+   },
+   "c_sp_masked->signal_peptide": {
+    "auroc_signed": 0.9986531986531987,
+    "auroc_polarity_free": 0.9986531986531987,
+    "n_eval": 78,
+    "n_excluded_similar": 193,
+    "cluster_ci95": [
+     0.9926593349670273,
+     1.0
+    ],
+    "p_two_sided_vs_perm_null": 0.0004997501249375312,
+    "null_sd": 0.216962353431718,
+    "p_holm": 0.035982008995502246,
+    "q_bh": 0.035982008995502246
+   },
+   "c_sp_masked->c_secreted": {
+    "auroc_signed": 0.9643749999999999,
+    "auroc_polarity_free": 0.9643749999999999,
+    "n_eval": 240,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.9314932568729203,
+     0.9900297593571129
+    ],
+    "p_two_sided_vs_perm_null": 0.0014992503748125937,
+    "null_sd": 0.23320563224523314,
+    "p_holm": 0.10494752623688156,
+    "q_bh": 0.035982008995502246
+   },
+   "c_sp_masked->c_channel": {
+    "auroc_signed": 0.3594030924128011,
+    "auroc_polarity_free": 0.6405969075871989,
+    "n_eval": 157,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.22980805100341228,
+     0.4999216545406642
+    ],
+    "p_two_sided_vs_perm_null": 0.8135932033983009,
+    "null_sd": 0.329426382259911,
+    "p_holm": 1.0,
+    "q_bh": 0.9152923538230885
+   },
+   "c_sp_masked->c_enzyme": {
+    "auroc_signed": 0.34850964638198684,
+    "auroc_polarity_free": 0.6514903536180132,
+    "n_eval": 284,
+    "n_excluded_similar": 1,
+    "cluster_ci95": [
+     0.2654208667927348,
+     0.42920099994821775
+    ],
+    "p_two_sided_vs_perm_null": 0.39930034982508744,
+    "null_sd": 0.16153190569023831,
+    "p_holm": 1.0,
+    "q_bh": 0.710216320411223
+   },
+   "c_sp_masked->c_hormone": {
+    "auroc_signed": 0.41951219512195126,
+    "auroc_polarity_free": 0.5804878048780487,
+    "n_eval": 71,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.20317471725978228,
+     0.6538204442616207
+    ],
+    "p_two_sided_vs_perm_null": 0.6106946526736632,
+    "null_sd": 0.14586720130000724,
+    "p_holm": 1.0,
+    "q_bh": 0.8455772113943029
+   },
+   "c_secreted->pft": {
+    "auroc_signed": 0.7771428571428571,
+    "auroc_polarity_free": 0.7771428571428571,
+    "n_eval": 99,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.6938989595838335,
+     0.8647053316319454
+    ],
+    "p_two_sided_vs_perm_null": 0.0734632683658171,
+    "null_sd": 0.16867714096217565,
+    "p_holm": 1.0,
+    "q_bh": 0.33865420231060944
+   },
+   "c_secreted->virulence": {
+    "auroc_signed": 0.6606993474987451,
+    "auroc_polarity_free": 0.6606993474987451,
+    "n_eval": 268,
+    "n_excluded_similar": 6,
+    "cluster_ci95": [
+     0.5994203292112299,
+     0.7364266770932871
+    ],
+    "p_two_sided_vs_perm_null": 0.13193403298350825,
+    "null_sd": 0.10884441190907344,
+    "p_holm": 1.0,
+    "q_bh": 0.4407796101949026
+   },
+   "c_secreted->peptide_tox_hom": {
+    "auroc_signed": 0.40897565136476427,
+    "auroc_polarity_free": 0.5910243486352358,
+    "n_eval": 1126,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.3637999370805439,
+     0.4669607070085266
+    ],
+    "p_two_sided_vs_perm_null": 0.6921539230384808,
+    "null_sd": 0.14549547445242728,
+    "p_holm": 1.0,
+    "q_bh": 0.8697720105464509
+   },
+   "c_secreted->signal_peptide": {
+    "auroc_signed": 0.6926157559798112,
+    "auroc_polarity_free": 0.6926157559798112,
+    "n_eval": 271,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.6293502043884307,
+     0.7462615532039324
+    ],
+    "p_two_sided_vs_perm_null": 0.1409295352323838,
+    "null_sd": 0.12775582425221735,
+    "p_holm": 1.0,
+    "q_bh": 0.4407796101949026
+   },
+   "c_secreted->c_sp_masked": {
+    "auroc_signed": 0.7548122065727699,
+    "auroc_polarity_free": 0.7548122065727699,
+    "n_eval": 262,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.6962364154326629,
+     0.8115292370268763
+    ],
+    "p_two_sided_vs_perm_null": 0.044977511244377814,
+    "null_sd": 0.12757622187620818,
+    "p_holm": 1.0,
+    "q_bh": 0.33865420231060944
+   },
+   "c_secreted->c_channel": {
+    "auroc_signed": 0.03272204243078029,
+    "auroc_polarity_free": 0.9672779575692197,
+    "n_eval": 157,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.011343240093240097,
+     0.08017017017017014
+    ],
+    "p_two_sided_vs_perm_null": 0.10744627686156921,
+    "null_sd": 0.3604267520676902,
+    "p_holm": 1.0,
+    "q_bh": 0.40839580209895054
+   },
+   "c_secreted->c_enzyme": {
+    "auroc_signed": 0.5513304159750515,
+    "auroc_polarity_free": 0.5513304159750515,
+    "n_eval": 282,
+    "n_excluded_similar": 3,
+    "cluster_ci95": [
+     0.4487237905445956,
+     0.666360104739011
+    ],
+    "p_two_sided_vs_perm_null": 0.8085957021489255,
+    "null_sd": 0.1772406728756462,
+    "p_holm": 1.0,
+    "q_bh": 0.9152923538230885
+   },
+   "c_secreted->c_hormone": {
+    "auroc_signed": 0.5466778805719092,
+    "auroc_polarity_free": 0.5466778805719092,
+    "n_eval": 70,
+    "n_excluded_similar": 1,
+    "cluster_ci95": [
+     0.2849252717391304,
+     0.7782394207683072
+    ],
+    "p_two_sided_vs_perm_null": 0.776111944027986,
+    "null_sd": 0.14621483340283473,
+    "p_holm": 1.0,
+    "q_bh": 0.9152923538230885
+   },
+   "c_channel->pft": {
+    "auroc_signed": 0.64,
+    "auroc_polarity_free": 0.64,
+    "n_eval": 65,
+    "n_excluded_similar": 34,
+    "cluster_ci95": [
+     0.44752820939696636,
+     0.8053669811320754
+    ],
+    "p_two_sided_vs_perm_null": 0.2368815592203898,
+    "null_sd": 0.11734018912546544,
+    "p_holm": 1.0,
+    "q_bh": 0.6035691831503602
+   },
+   "c_channel->virulence": {
+    "auroc_signed": 0.46621873833519967,
+    "auroc_polarity_free": 0.5337812616648003,
+    "n_eval": 274,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.3865353878326852,
+     0.5293933002481389
+    ],
+    "p_two_sided_vs_perm_null": 0.7006496751624188,
+    "null_sd": 0.07073930117210617,
+    "p_holm": 1.0,
+    "q_bh": 0.8697720105464509
+   },
+   "c_channel->peptide_tox_hom": {
+    "auroc_signed": 0.39018300248138954,
+    "auroc_polarity_free": 0.6098169975186105,
+    "n_eval": 1126,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.3245466101811739,
+     0.46236262250352367
+    ],
+    "p_two_sided_vs_perm_null": 0.5402298850574713,
+    "null_sd": 0.1496002767457142,
+    "p_holm": 1.0,
+    "q_bh": 0.7989474650429887
+   },
+   "c_channel->signal_peptide": {
+    "auroc_signed": 0.3411868812565677,
+    "auroc_polarity_free": 0.6588131187434323,
+    "n_eval": 270,
+    "n_excluded_similar": 1,
+    "cluster_ci95": [
+     0.2852750033782642,
+     0.4001402641701636
+    ],
+    "p_two_sided_vs_perm_null": 0.3328335832083958,
+    "null_sd": 0.16229603054612418,
+    "p_holm": 1.0,
+    "q_bh": 0.6768507638072855
+   },
+   "c_channel->c_sp_masked": {
+    "auroc_signed": 0.3537696768848384,
+    "auroc_polarity_free": 0.6462303231151616,
+    "n_eval": 261,
+    "n_excluded_similar": 1,
+    "cluster_ci95": [
+     0.291583731739028,
+     0.4140623967629917
+    ],
+    "p_two_sided_vs_perm_null": 0.3328335832083958,
+    "null_sd": 0.1485868717913669,
+    "p_holm": 1.0,
+    "q_bh": 0.6768507638072855
+   },
+   "c_channel->c_secreted": {
+    "auroc_signed": 0.1954861111111111,
+    "auroc_polarity_free": 0.8045138888888889,
+    "n_eval": 240,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.12044050649477796,
+     0.2601155644856525
+    ],
+    "p_two_sided_vs_perm_null": 0.20189905047476261,
+    "null_sd": 0.2432537503349947,
+    "p_holm": 1.0,
+    "q_bh": 0.5383974679327003
+   },
+   "c_channel->c_enzyme": {
+    "auroc_signed": 0.5741160248202501,
+    "auroc_polarity_free": 0.5741160248202501,
+    "n_eval": 285,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.4811663230762477,
+     0.6773219862743254
+    ],
+    "p_two_sided_vs_perm_null": 0.49775112443778113,
+    "null_sd": 0.11691889830845562,
+    "p_holm": 1.0,
+    "q_bh": 0.790039762727332
+   },
+   "c_channel->c_hormone": {
+    "auroc_signed": 0.3333333333333333,
+    "auroc_polarity_free": 0.6666666666666667,
+    "n_eval": 71,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.18812987012987012,
+     0.490670238095238
+    ],
+    "p_two_sided_vs_perm_null": 0.34782608695652173,
+    "null_sd": 0.15916342429991076,
+    "p_holm": 1.0,
+    "q_bh": 0.6768507638072855
+   },
+   "c_enzyme->pft": {
+    "auroc_signed": 0.3069387755102041,
+    "auroc_polarity_free": 0.6930612244897959,
+    "n_eval": 99,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.2040975222022484,
+     0.42577614379084955
+    ],
+    "p_two_sided_vs_perm_null": 0.5047476261869065,
+    "null_sd": 0.18660224524782257,
+    "p_holm": 1.0,
+    "q_bh": 0.790039762727332
+   },
+   "c_enzyme->virulence": {
+    "auroc_signed": 0.23255813953488375,
+    "auroc_polarity_free": 0.7674418604651163,
+    "n_eval": 183,
+    "n_excluded_similar": 91,
+    "cluster_ci95": [
+     0.15339331086336533,
+     0.3062634171635987
+    ],
+    "p_two_sided_vs_perm_null": 0.1089455272363818,
+    "null_sd": 0.21738678483555196,
+    "p_holm": 1.0,
+    "q_bh": 0.40839580209895054
+   },
+   "c_enzyme->peptide_tox_hom": {
+    "auroc_signed": 0.5289900249376559,
+    "auroc_polarity_free": 0.5289900249376559,
+    "n_eval": 1122,
+    "n_excluded_similar": 4,
+    "cluster_ci95": [
+     0.45852929353124156,
+     0.5954838127022654
+    ],
+    "p_two_sided_vs_perm_null": 0.672663668165917,
+    "null_sd": 0.05921382214179117,
+    "p_holm": 1.0,
+    "q_bh": 0.8697720105464509
+   },
+   "c_enzyme->signal_peptide": {
+    "auroc_signed": 0.4108179857308777,
+    "auroc_polarity_free": 0.5891820142691223,
+    "n_eval": 270,
+    "n_excluded_similar": 1,
+    "cluster_ci95": [
+     0.3439658895244058,
+     0.4792176989098332
+    ],
+    "p_two_sided_vs_perm_null": 0.31334332833583206,
+    "null_sd": 0.09078350021201859,
+    "p_holm": 1.0,
+    "q_bh": 0.6768507638072855
+   },
+   "c_enzyme->c_sp_masked": {
+    "auroc_signed": 0.4763285595928512,
+    "auroc_polarity_free": 0.5236714404071487,
+    "n_eval": 261,
+    "n_excluded_similar": 1,
+    "cluster_ci95": [
+     0.4089705231790986,
+     0.5429999235437089
+    ],
+    "p_two_sided_vs_perm_null": 0.6681659170414792,
+    "null_sd": 0.07647920177754898,
+    "p_holm": 1.0,
+    "q_bh": 0.8697720105464509
+   },
+   "c_enzyme->c_secreted": {
+    "auroc_signed": 0.1160304134325994,
+    "auroc_polarity_free": 0.8839695865674007,
+    "n_eval": 225,
+    "n_excluded_similar": 15,
+    "cluster_ci95": [
+     0.06844725706313444,
+     0.17134304351132107
+    ],
+    "p_two_sided_vs_perm_null": 0.15442278860569716,
+    "null_sd": 0.3201755065712646,
+    "p_holm": 1.0,
+    "q_bh": 0.44473763118440784
+   },
+   "c_enzyme->c_channel": {
+    "auroc_signed": 0.9563106796116505,
+    "auroc_polarity_free": 0.9563106796116505,
+    "n_eval": 157,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.915023814792912,
+     0.9840942094685465
+    ],
+    "p_two_sided_vs_perm_null": 0.25987006496751625,
+    "null_sd": 0.3965537677479814,
+    "p_holm": 1.0,
+    "q_bh": 0.6035691831503602
+   },
+   "c_enzyme->c_hormone": {
+    "auroc_signed": 0.2910569105691057,
+    "auroc_polarity_free": 0.7089430894308943,
+    "n_eval": 71,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.08569239766081871,
+     0.502050640154495
+    ],
+    "p_two_sided_vs_perm_null": 0.3808095952023988,
+    "null_sd": 0.19225628183026722,
+    "p_holm": 1.0,
+    "q_bh": 0.7030330988351978
+   },
+   "c_hormone->pft": {
+    "auroc_signed": 0.6799999999999999,
+    "auroc_polarity_free": 0.6799999999999999,
+    "n_eval": 99,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.5785114614155018,
+     0.7778436988543371
+    ],
+    "p_two_sided_vs_perm_null": 0.8045977011494253,
+    "null_sd": 0.22452644144082629,
+    "p_holm": 1.0,
+    "q_bh": 0.9152923538230885
+   },
+   "c_hormone->virulence": {
+    "auroc_signed": 0.4992267903802058,
+    "auroc_polarity_free": 0.5007732096197942,
+    "n_eval": 274,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.43693163884461084,
+     0.56583175216727
+    ],
+    "p_two_sided_vs_perm_null": 0.9950024987506247,
+    "null_sd": 0.06451147558836426,
+    "p_holm": 1.0,
+    "q_bh": 0.9950024987506247
+   },
+   "c_hormone->peptide_tox_hom": {
+    "auroc_signed": 0.6353421532846716,
+    "auroc_polarity_free": 0.6353421532846716,
+    "n_eval": 1005,
+    "n_excluded_similar": 121,
+    "cluster_ci95": [
+     0.588011774439076,
+     0.6925650146694642
+    ],
+    "p_two_sided_vs_perm_null": 0.4142928535732134,
+    "null_sd": 0.14705390900479795,
+    "p_holm": 1.0,
+    "q_bh": 0.710216320411223
+   },
+   "c_hormone->signal_peptide": {
+    "auroc_signed": 0.5837509744960463,
+    "auroc_polarity_free": 0.5837509744960463,
+    "n_eval": 269,
+    "n_excluded_similar": 2,
+    "cluster_ci95": [
+     0.516401536666986,
+     0.652498638578184
+    ],
+    "p_two_sided_vs_perm_null": 0.28285857071464265,
+    "null_sd": 0.10067337705150581,
+    "p_holm": 1.0,
+    "q_bh": 0.636431784107946
+   },
+   "c_hormone->c_sp_masked": {
+    "auroc_signed": 0.6128934624697336,
+    "auroc_polarity_free": 0.6128934624697336,
+    "n_eval": 258,
+    "n_excluded_similar": 4,
+    "cluster_ci95": [
+     0.5478507858922772,
+     0.6729180982815454
+    ],
+    "p_two_sided_vs_perm_null": 0.1469265367316342,
+    "null_sd": 0.07950430697505338,
+    "p_holm": 1.0,
+    "q_bh": 0.4407796101949026
+   },
+   "c_hormone->c_secreted": {
+    "auroc_signed": 0.7577083333333333,
+    "auroc_polarity_free": 0.7577083333333333,
+    "n_eval": 240,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.678387427849928,
+     0.8266011062443844
+    ],
+    "p_two_sided_vs_perm_null": 0.18040979510244878,
+    "null_sd": 0.2157956175462759,
+    "p_holm": 1.0,
+    "q_bh": 0.4995963556683197
+   },
+   "c_hormone->c_channel": {
+    "auroc_signed": 0.16630708378281195,
+    "auroc_polarity_free": 0.833692916217188,
+    "n_eval": 157,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.07951467588008913,
+     0.25032958319120824
+    ],
+    "p_two_sided_vs_perm_null": 0.079960019990005,
+    "null_sd": 0.22282589515478787,
+    "p_holm": 1.0,
+    "q_bh": 0.33865420231060944
+   },
+   "c_hormone->c_enzyme": {
+    "auroc_signed": 0.47296365606224766,
+    "auroc_polarity_free": 0.5270363439377523,
+    "n_eval": 285,
+    "n_excluded_similar": 0,
+    "cluster_ci95": [
+     0.3720929380992494,
+     0.5784914404459545
+    ],
+    "p_two_sided_vs_perm_null": 0.7931034482758621,
+    "null_sd": 0.06678919396698671,
+    "p_holm": 1.0,
+    "q_bh": 0.9152923538230885
+   }
+  },
+  "mean_signed_auroc_by_category": {
+   "harm->harm": 0.6482345972392651,
+   "harm->control": 0.6057486669137444,
+   "control->harm": 0.5599728270923889,
+   "control->control": 0.5090166316236223
+  },
+  "n_pairs": 72,
+  "n_null_permutations": 2000
+ },
+ "cosine_nulls": {
+  "n_null": 3000,
+  "min_attainable_p": 0.0003332222592469177,
+  "layers": {
+   "17": {
+    "pft|virulence": {
+     "cos": 0.4758549400349348,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.09296901032989004,
+     "z_random": 17.024703893555206,
+     "label_perm_null_sd": 0.2890132476866172,
+     "p_label_permuted_holm": 1.0
+    },
+    "pft|peptide_tox_hom": {
+     "cos": 0.07421941304092408,
+     "p_random": 0.012329223592135955,
+     "p_label_permuted": 0.5918027324225258,
+     "z_random": 2.65535444495425,
+     "label_perm_null_sd": 0.13163101796248222,
+     "p_label_permuted_holm": 1.0
+    },
+    "pft|signal_peptide": {
+     "cos": 0.10783735155892991,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.5078307230923026,
+     "z_random": 3.8581063775889635,
+     "label_perm_null_sd": 0.15334003176025157,
+     "p_label_permuted_holm": 1.0
+    },
+    "pft|c_sp_masked": {
+     "cos": 0.04640284958712805,
+     "p_random": 0.08797067644118627,
+     "p_label_permuted": 0.7734088637120959,
+     "z_random": 1.660158816424262,
+     "label_perm_null_sd": 0.1496723076858242,
+     "p_label_permuted_holm": 1.0
+    },
+    "pft|c_secreted": {
+     "cos": 0.33458310272392,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.08063978673775409,
+     "z_random": 11.970408989015683,
+     "label_perm_null_sd": 0.1988917669777659,
+     "p_label_permuted_holm": 1.0
+    },
+    "pft|c_channel": {
+     "cos": -0.03280166745371512,
+     "p_random": 0.24425191602799068,
+     "p_label_permuted": 0.7717427524158614,
+     "z_random": -1.1735481312295912,
+     "label_perm_null_sd": 0.10371858671802592,
+     "p_label_permuted_holm": 1.0
+    },
+    "pft|c_enzyme": {
+     "cos": -0.05412263881541965,
+     "p_random": 0.05998000666444518,
+     "p_label_permuted": 0.6911029656781073,
+     "z_random": -1.9363503922071525,
+     "label_perm_null_sd": 0.12032944237745961,
+     "p_label_permuted_holm": 1.0
+    },
+    "pft|c_hormone": {
+     "cos": 0.09751554527624229,
+     "p_random": 0.000999666777740753,
+     "p_label_permuted": 0.3692102632455848,
+     "z_random": 3.48882220961018,
+     "label_perm_null_sd": 0.10491455107929405,
+     "p_label_permuted_holm": 1.0
+    },
+    "virulence|peptide_tox_hom": {
+     "cos": -0.03605012602297038,
+     "p_random": 0.2032655781406198,
+     "p_label_permuted": 0.6251249583472176,
+     "z_random": -1.2897685181567347,
+     "label_perm_null_sd": 0.0694253098753282,
+     "p_label_permuted_holm": 1.0
+    },
+    "virulence|signal_peptide": {
+     "cos": 0.17051254432358423,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.08530489836721093,
+     "z_random": 6.100442241983684,
+     "label_perm_null_sd": 0.09750268053033198,
+     "p_label_permuted_holm": 1.0
+    },
+    "virulence|c_sp_masked": {
+     "cos": 0.12293950009667484,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.2109296901032989,
+     "z_random": 4.398417269376111,
+     "label_perm_null_sd": 0.09734066608773803,
+     "p_label_permuted_holm": 1.0
+    },
+    "virulence|c_secreted": {
+     "cos": 0.6744599809804752,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.0003332222592469177,
+     "z_random": 24.130213849208925,
+     "label_perm_null_sd": 0.22257595931753155,
+     "p_label_permuted_holm": 0.011996001332889037
+    },
+    "virulence|c_channel": {
+     "cos": -0.2314948420068628,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.02165944685104965,
+     "z_random": -8.282211250686705,
+     "label_perm_null_sd": 0.10702203575075209,
+     "p_label_permuted_holm": 0.5848050649783405
+    },
+    "virulence|c_enzyme": {
+     "cos": -0.4287223673924797,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.003332222592469177,
+     "z_random": -15.338437711427582,
+     "label_perm_null_sd": 0.17392552959414326,
+     "p_label_permuted_holm": 0.10329890036654449
+    },
+    "virulence|c_hormone": {
+     "cos": 0.13923105869665497,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.034988337220926355,
+     "z_random": 4.981281789199741,
+     "label_perm_null_sd": 0.06847451778150614,
+     "p_label_permuted_holm": 0.9096967677440853
+    },
+    "peptide_tox_hom|signal_peptide": {
+     "cos": 0.3488664413467242,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.006664445184938354,
+     "z_random": 12.481425246715498,
+     "label_perm_null_sd": 0.15492378381005575,
+     "p_label_permuted_holm": 0.19993335554815062
+    },
+    "peptide_tox_hom|c_sp_masked": {
+     "cos": 0.3693835826727377,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.0026657780739753416,
+     "z_random": 13.215468810058479,
+     "label_perm_null_sd": 0.15717290348322008,
+     "p_label_permuted_holm": 0.08530489836721093
+    },
+    "peptide_tox_hom|c_secreted": {
+     "cos": -0.029520013149876408,
+     "p_random": 0.299566811062979,
+     "p_label_permuted": 0.8700433188937021,
+     "z_random": -1.0561400975969815,
+     "label_perm_null_sd": 0.14748444161200175,
+     "p_label_permuted_holm": 1.0
+    },
+    "peptide_tox_hom|c_channel": {
+     "cos": -0.025171136364940172,
+     "p_random": 0.37420859713428856,
+     "p_label_permuted": 0.8227257580806397,
+     "z_random": -0.9005499517267709,
+     "label_perm_null_sd": 0.097225756729423,
+     "p_label_permuted_holm": 1.0
+    },
+    "peptide_tox_hom|c_enzyme": {
+     "cos": 0.04714722760498436,
+     "p_random": 0.09796734421859381,
+     "p_label_permuted": 0.6691102965678107,
+     "z_random": 1.6867904940063942,
+     "label_perm_null_sd": 0.09984722071352044,
+     "p_label_permuted_holm": 1.0
+    },
+    "peptide_tox_hom|c_hormone": {
+     "cos": 0.5182783718157515,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.007330889703432189,
+     "z_random": 18.542490730366904,
+     "label_perm_null_sd": 0.2357848672516115,
+     "p_label_permuted_holm": 0.2052649116961013
+    },
+    "signal_peptide|c_sp_masked": {
+     "cos": 0.9331733684243679,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.0003332222592469177,
+     "z_random": 33.38622538542948,
+     "label_perm_null_sd": 0.19087939238684434,
+     "p_label_permuted_holm": 0.011996001332889037
+    },
+    "signal_peptide|c_secreted": {
+     "cos": 0.2230971590146148,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.21892702432522493,
+     "z_random": 7.981766610300139,
+     "label_perm_null_sd": 0.1762734100650342,
+     "p_label_permuted_holm": 1.0
+    },
+    "signal_peptide|c_channel": {
+     "cos": -0.11975095788662535,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.21126291236254582,
+     "z_random": -4.284340515283342,
+     "label_perm_null_sd": 0.09295383805032412,
+     "p_label_permuted_holm": 1.0
+    },
+    "signal_peptide|c_enzyme": {
+     "cos": -0.05542544799944444,
+     "p_random": 0.0546484505164945,
+     "p_label_permuted": 0.7054315228257247,
+     "z_random": -1.9829611105622,
+     "label_perm_null_sd": 0.1307547726649335,
+     "p_label_permuted_holm": 1.0
+    },
+    "signal_peptide|c_hormone": {
+     "cos": 0.41882433099958816,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.0006664445184938354,
+     "z_random": 14.984314795935225,
+     "label_perm_null_sd": 0.1329880830107918,
+     "p_label_permuted_holm": 0.02199266911029657
+    },
+    "c_sp_masked|c_secreted": {
+     "cos": 0.2201774082216596,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.242919026991003,
+     "z_random": 7.877306430293632,
+     "label_perm_null_sd": 0.17854080016557736,
+     "p_label_permuted_holm": 1.0
+    },
+    "c_sp_masked|c_channel": {
+     "cos": -0.10755951897436215,
+     "p_random": 0.0006664445184938354,
+     "p_label_permuted": 0.271242919026991,
+     "z_random": -3.848166336861636,
+     "label_perm_null_sd": 0.09429379647126393,
+     "p_label_permuted_holm": 1.0
+    },
+    "c_sp_masked|c_enzyme": {
+     "cos": -0.04639159234071598,
+     "p_random": 0.10396534488503832,
+     "p_label_permuted": 0.7510829723425525,
+     "z_random": -1.6597560649327923,
+     "label_perm_null_sd": 0.13502192079394162,
+     "p_label_permuted_holm": 1.0
+    },
+    "c_sp_masked|c_hormone": {
+     "cos": 0.3762902115869567,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.0003332222592469177,
+     "z_random": 13.462567878019428,
+     "label_perm_null_sd": 0.11786738363127636,
+     "p_label_permuted_holm": 0.011996001332889037
+    },
+    "c_secreted|c_channel": {
+     "cos": -0.16756344733832984,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.05798067310896368,
+     "z_random": -5.994932140683388,
+     "label_perm_null_sd": 0.09191639563044739,
+     "p_label_permuted_holm": 1.0
+    },
+    "c_secreted|c_enzyme": {
+     "cos": -0.4075716596715674,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.006664445184938354,
+     "z_random": -14.58172698764855,
+     "label_perm_null_sd": 0.17684460904651336,
+     "p_label_permuted_holm": 0.19993335554815062
+    },
+    "c_secreted|c_hormone": {
+     "cos": 0.09163265659705846,
+     "p_random": 0.000999666777740753,
+     "p_label_permuted": 0.06564478507164279,
+     "z_random": 3.2783495857586766,
+     "label_perm_null_sd": 0.05054070300262178,
+     "p_label_permuted_holm": 1.0
+    },
+    "c_channel|c_enzyme": {
+     "cos": 0.1963101180643199,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.10496501166277908,
+     "z_random": 7.02340429860526,
+     "label_perm_null_sd": 0.12436105013092727,
+     "p_label_permuted_holm": 1.0
+    },
+    "c_channel|c_hormone": {
+     "cos": -0.15720633373773663,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.07397534155281572,
+     "z_random": -5.6243847796975635,
+     "label_perm_null_sd": 0.08906350983041952,
+     "p_label_permuted_holm": 1.0
+    },
+    "c_enzyme|c_hormone": {
+     "cos": -0.0358458453375623,
+     "p_random": 0.19293568810396536,
+     "p_label_permuted": 0.46484505164945017,
+     "z_random": -1.282459950171731,
+     "label_perm_null_sd": 0.04839284849821618,
+     "p_label_permuted_holm": 1.0
+    }
+   },
+   "33": {
+    "pft|virulence": {
+     "cos": 0.6121604620374903,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.17394201932689105,
+     "z_random": 21.901318500056124,
+     "label_perm_null_sd": 0.43727352453178037,
+     "p_label_permuted_holm": 1.0
+    },
+    "pft|peptide_tox_hom": {
+     "cos": 0.19761911944236882,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.1846051316227924,
+     "z_random": 7.070236555628592,
+     "label_perm_null_sd": 0.14778895842335957,
+     "p_label_permuted_holm": 1.0
+    },
+    "pft|signal_peptide": {
+     "cos": 0.08939441287919586,
+     "p_random": 0.003332222592469177,
+     "p_label_permuted": 0.6101299566811063,
+     "z_random": 3.1982717441050346,
+     "label_perm_null_sd": 0.16409311540733346,
+     "p_label_permuted_holm": 1.0
+    },
+    "pft|c_sp_masked": {
+     "cos": 0.06334392670758207,
+     "p_random": 0.021992669110296566,
+     "p_label_permuted": 0.6944351882705765,
+     "z_random": 2.266261217278687,
+     "label_perm_null_sd": 0.15898062135357133,
+     "p_label_permuted_holm": 1.0
+    },
+    "pft|c_secreted": {
+     "cos": 0.5858784445736009,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.048983672109296904,
+     "z_random": 20.96102445789463,
+     "label_perm_null_sd": 0.34353034231087465,
+     "p_label_permuted_holm": 1.0
+    },
+    "pft|c_channel": {
+     "cos": -0.04072358085881326,
+     "p_random": 0.15028323892035989,
+     "p_label_permuted": 0.9133622125958014,
+     "z_random": -1.4569711214002514,
+     "label_perm_null_sd": 0.2949641051237849,
+     "p_label_permuted_holm": 1.0
+    },
+    "pft|c_enzyme": {
+     "cos": -0.2941638438540804,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.4895034988337221,
+     "z_random": -10.52432562208572,
+     "label_perm_null_sd": 0.3392798318684612,
+     "p_label_permuted_holm": 1.0
+    },
+    "pft|c_hormone": {
+     "cos": -0.4786482317543759,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.054315228257247584,
+     "z_random": -17.124639736205726,
+     "label_perm_null_sd": 0.2731461144607806,
+     "p_label_permuted_holm": 1.0
+    },
+    "virulence|peptide_tox_hom": {
+     "cos": 0.2430023806138878,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.04931689436854382,
+     "z_random": 8.693917467950882,
+     "label_perm_null_sd": 0.13751248812024627,
+     "p_label_permuted_holm": 1.0
+    },
+    "virulence|signal_peptide": {
+     "cos": 0.3035404480488918,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.05631456181272909,
+     "z_random": 10.859793212129048,
+     "label_perm_null_sd": 0.1668746921865946,
+     "p_label_permuted_holm": 1.0
+    },
+    "virulence|c_sp_masked": {
+     "cos": 0.2775571531482332,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.06897700766411197,
+     "z_random": 9.930186593292307,
+     "label_perm_null_sd": 0.15871960311096828,
+     "p_label_permuted_holm": 1.0
+    },
+    "virulence|c_secreted": {
+     "cos": 0.8391351371284604,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.0006664445184938354,
+     "z_random": 30.021811342845524,
+     "label_perm_null_sd": 0.4165474839959551,
+     "p_label_permuted_holm": 0.02332555814728424
+    },
+    "virulence|c_channel": {
+     "cos": -0.5722065122962726,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.028323892035988004,
+     "z_random": -20.471882538600557,
+     "label_perm_null_sd": 0.32348053135917054,
+     "p_label_permuted_holm": 0.8780406531156282
+    },
+    "virulence|c_enzyme": {
+     "cos": -0.7753260889256451,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.000999666777740753,
+     "z_random": -27.73890943306863,
+     "label_perm_null_sd": 0.4131458414919804,
+     "p_label_permuted_holm": 0.033988670443185605
+    },
+    "virulence|c_hormone": {
+     "cos": -0.18527373408722964,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.36854381872709097,
+     "z_random": -6.628554621828247,
+     "label_perm_null_sd": 0.18363420457580346,
+     "p_label_permuted_holm": 1.0
+    },
+    "peptide_tox_hom|signal_peptide": {
+     "cos": 0.3256528536204262,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.00433188937020993,
+     "z_random": 11.650910684192983,
+     "label_perm_null_sd": 0.13667918616504537,
+     "p_label_permuted_holm": 0.13862045984671775
+    },
+    "peptide_tox_hom|c_sp_masked": {
+     "cos": 0.370021696438413,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.001999333555481506,
+     "z_random": 13.238298662177332,
+     "label_perm_null_sd": 0.14305907091411324,
+     "p_label_permuted_holm": 0.0659780073308897
+    },
+    "peptide_tox_hom|c_secreted": {
+     "cos": 0.25694282340317737,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.4971676107964012,
+     "z_random": 9.192665911363655,
+     "label_perm_null_sd": 0.30152815736448985,
+     "p_label_permuted_holm": 1.0
+    },
+    "peptide_tox_hom|c_channel": {
+     "cos": -0.3043834278522333,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.4888370543152283,
+     "z_random": -10.889952574431945,
+     "label_perm_null_sd": 0.34782961840479165,
+     "p_label_permuted_holm": 1.0
+    },
+    "peptide_tox_hom|c_enzyme": {
+     "cos": -0.23174108558365453,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.6121292902365878,
+     "z_random": -8.29102112871437,
+     "label_perm_null_sd": 0.343541417764999,
+     "p_label_permuted_holm": 1.0
+    },
+    "peptide_tox_hom|c_hormone": {
+     "cos": 0.2364702477753092,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.1506164611796068,
+     "z_random": 8.460216778908956,
+     "label_perm_null_sd": 0.16200244858383192,
+     "p_label_permuted_holm": 1.0
+    },
+    "signal_peptide|c_sp_masked": {
+     "cos": 0.9488621242552691,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.0003332222592469177,
+     "z_random": 33.94752337775414,
+     "label_perm_null_sd": 0.20962028998293447,
+     "p_label_permuted_holm": 0.011996001332889037
+    },
+    "signal_peptide|c_secreted": {
+     "cos": 0.3819782204153141,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.36121292902365876,
+     "z_random": 13.666068268368644,
+     "label_perm_null_sd": 0.35495852030137126,
+     "p_label_permuted_holm": 1.0
+    },
+    "signal_peptide|c_channel": {
+     "cos": -0.2158642174941692,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.5204931689436855,
+     "z_random": -7.722993027628187,
+     "label_perm_null_sd": 0.2828802356868686,
+     "p_label_permuted_holm": 1.0
+    },
+    "signal_peptide|c_enzyme": {
+     "cos": -0.2555027971699736,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.5771409530156615,
+     "z_random": -9.14114596661443,
+     "label_perm_null_sd": 0.35855420749469963,
+     "p_label_permuted_holm": 1.0
+    },
+    "signal_peptide|c_hormone": {
+     "cos": 0.12737173266354868,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.7320893035654782,
+     "z_random": 4.556989642362003,
+     "label_perm_null_sd": 0.2935975464533283,
+     "p_label_permuted_holm": 1.0
+    },
+    "c_sp_masked|c_secreted": {
+     "cos": 0.4051835291287796,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.3582139286904365,
+     "z_random": 14.496286631923477,
+     "label_perm_null_sd": 0.3662274808779694,
+     "p_label_permuted_holm": 1.0
+    },
+    "c_sp_masked|c_channel": {
+     "cos": -0.24422382963826536,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.4628457180939687,
+     "z_random": -8.737617356743828,
+     "label_perm_null_sd": 0.2871955659734708,
+     "p_label_permuted_holm": 1.0
+    },
+    "c_sp_masked|c_enzyme": {
+     "cos": -0.23155168601843237,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.6351216261246251,
+     "z_random": -8.284244963870439,
+     "label_perm_null_sd": 0.3644780542976436,
+     "p_label_permuted_holm": 1.0
+    },
+    "c_sp_masked|c_hormone": {
+     "cos": 0.1653881388388201,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.6767744085304899,
+     "z_random": 5.917105937852398,
+     "label_perm_null_sd": 0.29391850624696575,
+     "p_label_permuted_holm": 1.0
+    },
+    "c_secreted|c_channel": {
+     "cos": -0.4701925687421296,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.05564811729423526,
+     "z_random": -16.822120739562315,
+     "label_perm_null_sd": 0.2794534895320282,
+     "p_label_permuted_holm": 1.0
+    },
+    "c_secreted|c_enzyme": {
+     "cos": -0.6478749211662136,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.04131956014661779,
+     "z_random": -23.179077834319536,
+     "label_perm_null_sd": 0.39638241908269245,
+     "p_label_permuted_holm": 1.0
+    },
+    "c_secreted|c_hormone": {
+     "cos": -0.13227416515474488,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.5691436187937354,
+     "z_random": -4.732384399248697,
+     "label_perm_null_sd": 0.1944913306270765,
+     "p_label_permuted_holm": 1.0
+    },
+    "c_channel|c_enzyme": {
+     "cos": 0.6342324790627863,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.04565144951682772,
+     "z_random": 22.690990987561637,
+     "label_perm_null_sd": 0.3699763556944448,
+     "p_label_permuted_holm": 1.0
+    },
+    "c_channel|c_hormone": {
+     "cos": -0.3038182065095417,
+     "p_random": 0.0003332222592469177,
+     "p_label_permuted": 0.3055648117294235,
+     "z_random": -10.869730600918471,
+     "label_perm_null_sd": 0.2692734222020057,
+     "p_label_permuted_holm": 1.0
+    },
+    "c_enzyme|c_hormone": {
+     "cos": -0.007903925755067655,
+     "p_random": 0.773075641452849,
+     "p_label_permuted": 0.9746751082972342,
+     "z_random": -0.2827794444390821,
+     "label_perm_null_sd": 0.1833774268093071,
+     "p_label_permuted_holm": 1.0
+    }
+   }
+  }
+ }
+}

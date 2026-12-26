@@ -1,0 +1,158 @@
+id,acc,pident,qcov,kw,task,split,toxin_or_virulence
+captp_test_1003,Q4L6Q1,100.0,1.0,Ribonucleoprotein;Ribosomal protein;RNA-binding;rRNA-binding,c_hormone,train,False
+captp_test_1097,P0C5X3,100.0,1.0,Amphibian defense peptide;Antibiotic;Antimicrobial;Direct protein sequencing;Disulfide bond;Secreted,c_hormone,train,False
+captp_test_1113,Q9MS69,100.0,1.0,Chloroplast;Membrane;Photosynthesis;Photosystem II;Plastid;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_test_320,P36961,100.0,1.0,3D-structure;Antibiotic;Antimicrobial;Bacteriocin;Direct protein sequencing,c_hormone,val,False
+captp_test_333,P35902,100.0,1.0,Direct protein sequencing;Hydrolase,c_hormone,train,False
+captp_test_340,P0DPN2,100.0,1.0,Reference proteome,c_hormone,val,False
+captp_test_355,Q00369,100.0,1.0,Copper;Metal-binding;Metal-thiolate cluster,c_hormone,train,False
+captp_test_360,A7I140,100.0,1.0,Reference proteome;Ribonucleoprotein;Ribosomal protein,c_hormone,val,False
+captp_test_361,Q04PW1,100.0,1.0,Metal-binding;Reference proteome;Ribonucleoprotein;Ribosomal protein;RNA-binding;rRNA-binding;Zinc,c_hormone,train,False
+captp_test_376,P85236,100.0,1.0,Direct protein sequencing;Disulfide bond;Secreted,c_hormone,train,False
+captp_test_382,Q85FX7,100.0,1.0,Chloroplast;Electron transport;Membrane;Photosynthesis;Plastid;Reference proteome;Thylakoid;Transmembrane;Transmembrane helix;Transport,c_hormone,train,False
+captp_test_420,A8W3J7,100.0,1.0,Membrane;Photosynthesis;Photosystem II;Plastid;Reaction center;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_test_448,P85322,100.0,1.0,Aspartyl protease;Direct protein sequencing;Glycoprotein;Hydrolase;Protease;Secreted,c_hormone,train,False
+captp_test_462,P10119,100.0,1.0,Chromosome;Developmental protein;Differentiation;Direct protein sequencing;Disulfide bond;DNA condensation;DNA-binding;Nucleosome core;Nucleus;Reference proteome;Spermatogenesis,c_hormone,train,False
+captp_test_525,P85184,100.0,1.0,Direct protein sequencing;Disulfide bond;Knottin;Plant defense,c_hormone,train,False
+captp_test_557,P36937,100.0,1.0,3D-structure;Cell inner membrane;Cell membrane;Ion transport;Membrane;Potassium;Potassium transport;Reference proteome;Transmembrane;Transmembrane helix;Transport,c_hormone,test,False
+captp_test_594,Q8SL95,100.0,1.0,Chloroplast;Membrane;Photosynthesis;Photosystem II;Plastid;Reaction center;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,val,False
+captp_test_604,P15872,100.0,1.0,Chromosome;Direct protein sequencing;DNA-binding;Nucleus;Reference proteome,c_hormone,train,False
+captp_test_622,P23130,100.0,1.0,Antibiotic resistance;Leader peptide;Plasmid;Transposable element,c_hormone,train,False
+captp_test_676,O26653,100.0,1.0,Metal-binding;Reference proteome;Ribonucleoprotein;Ribosomal protein;RNA-binding;rRNA-binding;Zinc,c_hormone,train,False
+captp_test_745,P68672,100.0,1.0,Host membrane;Membrane;Transmembrane;Transmembrane helix;Virion,c_hormone,test,False
+captp_test_779,P30370,100.0,1.0,Cytoplasm;Direct protein sequencing;Endoplasmic reticulum;Nucleus;Reference proteome;Retinol-binding;Transport;Vitamin A,c_hormone,val,False
+captp_test_814,P69535,100.0,1.0,3D-structure;Host membrane;Membrane;Reference proteome;Transmembrane;Transmembrane helix;Virion,c_hormone,test,False
+captp_test_835,P01297,100.0,1.0,Amidation;Cell projection;Cleavage on pair of basic residues;Direct protein sequencing;Immunity;Innate immunity;Reference proteome;Secreted;Signal,c_hormone,train,False
+captp_test_876,O78513,100.0,1.0,Chloroplast;Membrane;Plastid;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_test_909,P81585,100.0,1.0,Cuticle;Direct protein sequencing;Repeat,c_hormone,train,False
+captp_test_910,P86794,100.0,1.0,3D-structure;Direct protein sequencing;Disulfide bond;Protease inhibitor;Serine protease inhibitor,c_hormone,train,False
+captp_test_923,Q2EEW5,100.0,1.0,Metal-binding;Plastid;Ribonucleoprotein;Ribosomal protein;RNA-binding;rRNA-binding;Zinc,c_hormone,train,False
+captp_test_982,A5F343,100.0,1.0,Ribonucleoprotein;Ribosomal protein;RNA-binding;rRNA-binding,c_hormone,train,False
+captp_train_1830,P81874,100.0,1.0,ATP-binding;Chaperone;Cytoplasm;Direct protein sequencing;Isomerase;Nucleotide-binding;Stress response,c_hormone,train,False
+captp_train_1859,P9WJG6,100.0,1.0,Cell membrane;Membrane;Reference proteome;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_train_1861,P82780,100.0,1.0,Amphibian defense peptide;Antibiotic;Antimicrobial;Direct protein sequencing;Disulfide bond;Secreted,c_hormone,train,False
+captp_train_1905,P0DPC6,100.0,1.0,Leader peptide;Reference proteome;Translation regulation,c_hormone,train,False
+captp_train_2056,P80775,100.0,1.0,Cell wall;Direct protein sequencing;Secreted,c_hormone,train,False
+captp_train_2073,Q8V6W4,100.0,1.0,,c_hormone,train,False
+captp_train_2089,Q3E815,100.0,1.0,Membrane;Reference proteome;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_train_2092,B3A0L2,100.0,1.0,Antibiotic;Antimicrobial;Direct protein sequencing;Fungicide;Secreted,c_hormone,val,False
+captp_train_2109,B0BZ70,100.0,1.0,Electron transport;Membrane;Photosynthesis;Reference proteome;Thylakoid;Transmembrane;Transmembrane helix;Transport,c_hormone,val,False
+captp_train_2112,P11419,100.0,1.0,Direct protein sequencing;Manganese;Metal-binding;Oxidoreductase,c_hormone,train,False
+captp_train_2128,Q9MUQ7,100.0,1.0,Chloroplast;Membrane;Photosynthesis;Photosystem II;Plastid;Reaction center;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_train_2162,P83306,100.0,1.0,Amphibian defense peptide;Antibiotic;Antimicrobial;Direct protein sequencing;Disulfide bond;Secreted,c_hormone,test,False
+captp_train_2230,A6BM34,100.0,1.0,Chloroplast;Membrane;Photosynthesis;Photosystem II;Plastid;Reaction center;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_train_2259,Q5MZZ8,100.0,1.0,Membrane;Photosynthesis;Photosystem I;Reference proteome;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,test,False
+captp_train_2271,Q54FX8,100.0,1.0,Reference proteome,c_hormone,train,False
+captp_train_2319,P81800,100.0,1.0,Direct protein sequencing;Disulfide bond;Hydrolase,c_hormone,train,False
+captp_train_2367,Q85FX8,100.0,1.0,Chloroplast;Electron transport;Membrane;Photosynthesis;Plastid;Reference proteome;Thylakoid;Transmembrane;Transmembrane helix;Transport,c_hormone,val,False
+captp_train_2373,P28794,100.0,1.0,Antibiotic;Antimicrobial;Direct protein sequencing;Fungicide;Plant defense;Reference proteome;Secreted,c_hormone,val,False
+captp_train_2436,G2TRK5,100.0,1.0,Membrane;Reference proteome;Signal-anchor;Transmembrane;Transmembrane helix,c_hormone,val,False
+captp_train_2453,A0T0B4,100.0,1.0,Chloroplast;Membrane;Photosynthesis;Photosystem I;Plastid;Reference proteome;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,test,False
+captp_train_2457,C0HJU5,100.0,1.0,Antimicrobial;Chitin-binding;Direct protein sequencing;Disulfide bond;Fungicide;Plant defense,c_hormone,train,False
+captp_train_2471,Q54GC9,100.0,1.0,Reference proteome,c_hormone,train,False
+captp_train_2486,P03884,100.0,1.0,Mitochondrion,c_hormone,train,False
+captp_train_2537,P32284,100.0,1.0,DNA replication;DNA-binding;Reference proteome,c_hormone,train,False
+captp_train_2551,P03623,100.0,1.0,3D-structure;Capsid protein;Helical capsid protein;Host cell inner membrane;Host cell membrane;Host membrane;Membrane;Reference proteome;Transmembrane;Transmembrane helix;Virion,c_hormone,train,False
+captp_train_2597,P83116,100.0,1.0,Aromatic hydrocarbons catabolism;Dioxygenase;Direct protein sequencing;Iron;Metal-binding;Oxidoreductase,c_hormone,train,False
+captp_train_2601,P0C5X5,100.0,1.0,Amphibian defense peptide;Antibiotic;Antimicrobial;Direct protein sequencing;Disulfide bond;Secreted,c_hormone,train,False
+captp_train_2636,P51395,100.0,1.0,Chloroplast;Membrane;Photosynthesis;Photosystem I;Plastid;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,test,False
+captp_train_2649,P56340,100.0,1.0,Chloroplast;Membrane;Photosynthesis;Photosystem I;Plastid;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_train_2804,P0CB62,100.0,1.0,Cell inner membrane;Cell membrane;Direct protein sequencing;Membrane;Reference proteome;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_train_2806,A0T0T9,100.0,1.0,3D-structure;Chloroplast;Membrane;Photosynthesis;Photosystem II;Plastid;Reaction center;Reference proteome;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_train_2915,Q54V54,100.0,1.0,Endoplasmic reticulum;Membrane;Reference proteome;Signal-anchor;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_train_2941,Q54752,100.0,1.0,Membrane;Photosynthesis;Photosystem I;Reference proteome;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_train_2970,P04357,100.0,1.0,Cadmium;Copper;Mercury;Metal-binding;Reference proteome;Zinc,c_hormone,val,False
+captp_train_2971,P03804,100.0,1.0,Reference proteome;Signal,c_hormone,train,False
+captp_train_3007,Q8LLV8,100.0,1.0,Auxin signaling pathway;Cytokinin signaling pathway;Developmental protein;Ethylene signaling pathway;Reference proteome,c_hormone,train,False
+captp_train_3022,Q3LI60,100.0,1.0,Keratin;Reference proteome;Repeat,c_hormone,train,False
+captp_train_3038,P39245,100.0,1.0,Reference proteome,c_hormone,train,False
+captp_train_3059,B2J1B5,100.0,1.0,Membrane;Photosynthesis;Photosystem II;Reference proteome;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,val,False
+captp_train_3086,O83793,100.0,1.0,Reference proteome,c_hormone,train,False
+captp_train_3139,A3PMI6,100.0,1.0,PQQ biosynthesis,c_hormone,val,False
+captp_train_3143,Q10986,100.0,1.0,Direct protein sequencing;Iron;Iron storage;Metal-binding,c_hormone,test,False
+captp_train_3149,P34166,100.0,1.0,Cell membrane;Direct protein sequencing;Lipoprotein;Membrane;Methylation;Pheromone;Prenylation;Reference proteome;Secreted,c_hormone,train,False
+captp_train_3150,P95673,100.0,1.0,3D-structure;Antenna complex;Bacteriochlorophyll;Cell inner membrane;Cell membrane;Chlorophyll;Chromophore;Direct protein sequencing;Light-harvesting polypeptide;Magnesium;Membrane;Metal-binding;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_train_3194,P10306,100.0,1.0,,c_hormone,train,False
+captp_train_3204,P84648,100.0,1.0,Direct protein sequencing;Disulfide bond;Knottin;Plant defense,c_hormone,test,False
+captp_train_3231,Q06798,100.0,1.0,Antibiotic resistance;Metal-binding;Reference proteome;Ribonucleoprotein;Ribosomal protein;RNA-binding;rRNA-binding;Zinc,c_hormone,train,False
+captp_train_3249,B7K767,100.0,1.0,Membrane;Photosynthesis;Photosystem I;Reference proteome;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_train_3262,P51206,100.0,1.0,Chloroplast;Membrane;Photosynthesis;Photosystem II;Plastid;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,val,False
+captp_train_3271,P0DSL7,100.0,1.0,Direct protein sequencing;Disulfide bond;Secreted,c_hormone,train,False
+captp_train_3294,P83348,100.0,1.0,Digestion;Direct protein sequencing;Hydrolase;Protease;Secreted;Serine protease,c_hormone,train,False
+captp_train_3323,P86014,100.0,1.0,Calcium;Direct protein sequencing;Heme;Hydrogen peroxide;Iron;Metal-binding;Oxidoreductase;Peroxidase;Secreted,c_hormone,test,False
+captp_train_3327,Q8TGT2,100.0,1.0,Membrane;Reference proteome;Transmembrane;Transmembrane helix,c_hormone,val,False
+captp_train_3346,Q1JEM3,100.0,1.0,Metal-binding;Ribonucleoprotein;Ribosomal protein;RNA-binding;rRNA-binding;Zinc,c_hormone,train,False
+captp_train_3408,Q12ZT7,100.0,1.0,Metal-binding;Reference proteome;Ribonucleoprotein;Ribosomal protein;RNA-binding;rRNA-binding;Zinc,c_hormone,train,False
+captp_train_3421,Q3IY06,100.0,1.0,Reference proteome;Ribonucleoprotein;Ribosomal protein;RNA-binding;rRNA-binding,c_hormone,train,False
+captp_train_3497,P02260,100.0,1.0,Chromosome;Direct protein sequencing;DNA condensation;DNA-binding;Nucleus,c_hormone,train,False
+captp_train_3498,P11969,100.0,1.0,Direct protein sequencing;Disulfide bond;Knottin;Protease inhibitor;Secreted;Serine protease inhibitor,c_hormone,train,False
+captp_train_3504,P0CK24,100.0,1.0,Reference proteome,c_hormone,train,False
+captp_train_3533,P0DQM5,100.0,1.0,Antibiotic;Antimicrobial;Bacteriocin;Isopeptide bond;Reference proteome;Secreted,c_hormone,train,False
+captp_train_3591,P84557,100.0,1.0,Direct protein sequencing;GTP-binding;Nucleotide-binding;Nucleus;Protein transport;Reference proteome;Transport,c_hormone,train,False
+captp_train_3689,C0H3V1,100.0,1.0,Membrane;Reference proteome;Transmembrane;Transmembrane helix,c_hormone,test,False
+captp_train_3738,Q10926,100.0,1.0,Reference proteome,c_hormone,train,False
+captp_train_3767,A5A616,100.0,1.0,3D-structure;Cell inner membrane;Cell membrane;Membrane;Reference proteome;Stress response;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_train_3804,P56685,100.0,1.0,Antibiotic;Antimicrobial;Direct protein sequencing;Disulfide bond;Secreted,c_hormone,train,False
+captp_train_3864,P84341,100.0,1.0,Antenna complex;Bile pigment;Chromophore;Direct protein sequencing;Electron transport;Membrane;Photosynthesis;Phycobilisome;Thylakoid;Transport,c_hormone,train,False
+captp_train_3972,P40840,100.0,1.0,Amphibian defense peptide;Antibiotic;Antimicrobial;Cytolysis;Direct protein sequencing;Disulfide bond;Hemolysis;Secreted,c_hormone,test,False
+captp_train_4087,P69016,100.0,1.0,Amidation;Amphibian defense peptide;Antibiotic;Antimicrobial;Direct protein sequencing;Secreted,c_hormone,train,False
+captp_train_4149,P84726,100.0,1.0,Direct protein sequencing,c_hormone,train,False
+captp_train_4184,B3QYE6,100.0,1.0,Metal-binding;Reference proteome;Ribonucleoprotein;Ribosomal protein;RNA-binding;rRNA-binding;Zinc,c_hormone,train,False
+captp_train_4197,Q85FK8,100.0,1.0,Chloroplast;Membrane;Photosynthesis;Photosystem II;Plastid;Reaction center;Reference proteome;RNA editing;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_train_4253,P58453,100.0,1.0,Direct protein sequencing;Disulfide bond;Knottin;Plant defense,c_hormone,test,False
+captp_train_4264,A0T0T2,100.0,1.0,3D-structure;Chloroplast;Membrane;Photosynthesis;Photosystem II;Plastid;Reference proteome;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_train_4288,P25510,100.0,1.0,Cell adhesion;Direct protein sequencing;Secreted,c_hormone,train,False
+captp_train_4300,Q5WZJ1,100.0,1.0,Metal-binding;Ribonucleoprotein;Ribosomal protein;RNA-binding;rRNA-binding;Zinc,c_hormone,train,False
+captp_train_4313,A7GJP4,100.0,1.0,Ribonucleoprotein;Ribosomal protein,c_hormone,val,False
+captp_train_4317,Q8TJ19,100.0,1.0,3D-structure;Metal-binding;Reference proteome;Ribonucleoprotein;Ribosomal protein;RNA-binding;rRNA-binding;Zinc,c_hormone,train,False
+captp_train_4374,A6MMM5,100.0,1.0,Chloroplast;Electron transport;Membrane;Photosynthesis;Plastid;Thylakoid;Transmembrane;Transmembrane helix;Transport,c_hormone,val,False
+captp_train_4392,P37863,100.0,1.0,Cytoplasm,c_hormone,train,False
+captp_train_4394,C0HL71,100.0,1.0,Antibiotic;Antimicrobial;Direct protein sequencing;Secreted,c_hormone,train,False
+captp_train_4444,A5FRW8,100.0,1.0,Metal-binding;Ribonucleoprotein;Ribosomal protein;RNA-binding;rRNA-binding;Zinc,c_hormone,train,False
+captp_train_4454,Q99283,100.0,1.0,Chromosome;Direct protein sequencing;DNA-binding;Nucleus,c_hormone,train,False
+captp_train_4602,P49527,100.0,1.0,Chloroplast;Electron transport;Membrane;Photosynthesis;Plastid;Thylakoid;Transmembrane;Transmembrane helix;Transport,c_hormone,train,False
+captp_train_4631,C0HJS6,100.0,1.0,Antibiotic;Antimicrobial;Direct protein sequencing;Disulfide bond;Knottin;Plant defense,c_hormone,test,False
+captp_train_4686,P27687,100.0,1.0,Direct protein sequencing;Iron;Metal-binding;Muscle protein;Oxygen transport;Transport,c_hormone,val,False
+captp_train_4757,P51318,100.0,1.0,Chloroplast;Electron transport;Membrane;Photosynthesis;Plastid;Thylakoid;Transmembrane;Transmembrane helix;Transport,c_hormone,val,False
+captp_train_4780,Q2QD69,100.0,1.0,Chloroplast;Membrane;Photosynthesis;Photosystem I;Plastid;Reference proteome;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_train_4806,P84633,100.0,1.0,Amyloplast;Chloroplast;Direct protein sequencing;Glycosyltransferase;Plastid;Starch biosynthesis;Transferase,c_hormone,train,False
+captp_train_4817,P12228,100.0,1.0,Chloroplast;Membrane;Photosynthesis;Photosystem II;Plastid;Reaction center;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_train_4853,P86063,100.0,1.0,Calcium;Direct protein sequencing;Heme;Hydrogen peroxide;Iron;Metal-binding;Oxidoreductase;Peroxidase,c_hormone,test,False
+captp_train_4857,P81733,100.0,1.0,Amidation;Cleavage on pair of basic residues;Direct protein sequencing;Neuropeptide;Secreted,c_hormone,test,False
+captp_train_4887,Q9TKY2,100.0,1.0,Chloroplast;Electron transport;Heme;Iron;Membrane;Metal-binding;Photosynthesis;Photosystem II;Plastid;Thylakoid;Transmembrane;Transmembrane helix;Transport,c_hormone,train,False
+captp_train_4999,C0HLP5,100.0,1.0,Direct protein sequencing;Disulfide bond;Knottin;Plant defense,c_hormone,train,False
+captp_train_5098,P23725,100.0,1.0,DNA-binding;FAD;Flavoprotein;Multifunctional enzyme;NAD;Oxidoreductase;Proline metabolism;Repressor;Transcription;Transcription regulation,c_hormone,train,False
+captp_train_5134,P53398,100.0,1.0,ATP-binding;Cytoplasm;Kinase;Nucleotide biosynthesis;Nucleotide-binding;Transferase,c_hormone,train,False
+captp_train_5141,P58445,100.0,1.0,Direct protein sequencing;Disulfide bond;Knottin;Plant defense,c_hormone,train,False
+captp_train_5157,P80736,100.0,1.0,Cytoplasm;Direct protein sequencing;Protease inhibitor;Reference proteome;Thiol protease inhibitor,c_hormone,train,False
+captp_train_5209,P84115,100.0,1.0,Amphibian defense peptide;Antibiotic;Antimicrobial;Cytolysis;Direct protein sequencing;Disulfide bond;Hemolysis;Secreted,c_hormone,train,False
+captp_train_5234,P85186,100.0,1.0,Direct protein sequencing;Disulfide bond;Knottin;Plant defense,c_hormone,test,False
+captp_train_5236,P85241,100.0,1.0,Direct protein sequencing;Disulfide bond;Knottin;Plant defense,c_hormone,train,False
+captp_train_5242,P85876,100.0,1.0,Antibiotic;Antimicrobial;Bacteriocin;Direct protein sequencing;Disulfide bond;Secreted,c_hormone,test,False
+captp_train_5277,Q5JDM8,100.0,1.0,3D-structure;Chromosome;Cytoplasm;DNA-directed RNA polymerase;Metal-binding;Nucleotidyltransferase;Reference proteome;Transcription;Transferase;Zinc,c_hormone,train,False
+captp_train_5330,Q31CR0,100.0,1.0,Membrane;Photosynthesis;Photosystem II;Reaction center;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_train_5338,Q5LXT4,100.0,1.0,Metal-binding;Ribonucleoprotein;Ribosomal protein;RNA-binding;rRNA-binding;Zinc,c_hormone,train,False
+captp_train_5363,A5N4N2,100.0,1.0,Metal-binding;Reference proteome;Ribonucleoprotein;Ribosomal protein;RNA-binding;rRNA-binding;Zinc,c_hormone,train,False
+captp_train_5384,A6Q202,100.0,1.0,Ribonucleoprotein;Ribosomal protein,c_hormone,train,False
+captp_train_5445,B0YPP7,100.0,1.0,Electron transport;Membrane;Plastid;Transmembrane;Transmembrane helix;Transport,c_hormone,val,False
+captp_train_5447,B1GZA6,100.0,1.0,Metal-binding;Reference proteome;Ribonucleoprotein;Ribosomal protein;RNA-binding;rRNA-binding;Zinc,c_hormone,train,False
+captp_train_5483,B3E3S3,100.0,1.0,Reference proteome;Ribonucleoprotein;Ribosomal protein,c_hormone,val,False
+captp_train_5524,C0HKJ9,100.0,1.0,Direct protein sequencing;Disulfide bond;Plant defense,c_hormone,train,False
+captp_train_5670,P20176,100.0,1.0,Chloroplast;Membrane;Photosynthesis;Photosystem II;Plastid;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,test,False
+captp_train_5693,P29005,100.0,1.0,Amidation;Amphibian defense peptide;Antibiotic;Antimicrobial;Direct protein sequencing;Secreted,c_hormone,train,False
+captp_train_5747,P48106,100.0,1.0,Cyanelle;Membrane;Photosynthesis;Photosystem II;Plastid;Reaction center;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_train_5760,P52390,100.0,1.0,Cytoplasm;Elongation factor;GTP-binding;Nucleotide-binding;Protein biosynthesis,c_hormone,train,False
+captp_train_5793,P80167,100.0,1.0,Amidation;Direct protein sequencing;Neuropeptide;Reference proteome;Secreted,c_hormone,train,False
+captp_train_5833,P82030,100.0,1.0,Amphibian defense peptide;Antibiotic;Antimicrobial;Direct protein sequencing;Secreted,c_hormone,test,False
+captp_train_5841,P82153,100.0,1.0,Amidation;Direct protein sequencing;Neuropeptide;Secreted,c_hormone,train,False
+captp_train_5866,P83499,100.0,1.0,Aspartyl protease;Direct protein sequencing;Glycoprotein;Hydrolase;Protease;Reference proteome;Secreted,c_hormone,train,False
+captp_train_5971,Q06RB2,100.0,1.0,Chloroplast;Membrane;Photosynthesis;Photosystem I;Plastid;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_train_5997,Q1ACG5,100.0,1.0,Chloroplast;Metal-binding;Plastid;Ribonucleoprotein;Ribosomal protein;RNA-binding;rRNA-binding;Zinc,c_hormone,train,False
+captp_train_6000,Q1AR58,100.0,1.0,Reference proteome;Ribonucleoprotein;Ribosomal protein,c_hormone,val,False
+captp_train_6026,Q30TQ4,100.0,1.0,Metal-binding;Reference proteome;Ribonucleoprotein;Ribosomal protein;RNA-binding;rRNA-binding;Zinc,c_hormone,train,False
+captp_train_6051,Q3J8T4,100.0,1.0,Metal-binding;Reference proteome;Ribonucleoprotein;Ribosomal protein;RNA-binding;rRNA-binding;Zinc,c_hormone,train,False
+captp_train_6056,Q3ZJ61,100.0,1.0,Chloroplast;Membrane;Photosynthesis;Photosystem I;Plastid;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_train_6105,Q73PL1,100.0,1.0,Metal-binding;Reference proteome;Ribonucleoprotein;Ribosomal protein;RNA-binding;rRNA-binding;Zinc,c_hormone,train,False
+captp_train_6136,Q85X31,100.0,1.0,Chloroplast;Membrane;Photosynthesis;Photosystem II;Plastid;Reaction center;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_train_6155,Q8YYG7,100.0,1.0,Membrane;Photosynthesis;Photosystem II;Reaction center;Reference proteome;Thylakoid;Transmembrane;Transmembrane helix,c_hormone,train,False
+captp_train_6347,P85400,100.0,1.0,Direct protein sequencing,c_hormone,train,False

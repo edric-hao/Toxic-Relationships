@@ -1,0 +1,38 @@
+{
+  "within_dataset_test_rows_similar_to_train_or_val": {
+    "virulence": 18,
+    "pft": 5,
+    "peptide_tox": 662,
+    "signal_peptide": 1
+  },
+  "within_dataset_fraction": {
+    "pft": 0.050505050505050504,
+    "virulence": 0.06569343065693431,
+    "peptide_tox": 0.5879218472468917,
+    "signal_peptide": 0.0036900369003690036
+  },
+  "cross_pair_excluded_test_rows": {
+    "pft->virulence": 2,
+    "signal_peptide->virulence": 4,
+    "virulence->signal_peptide": 11,
+    "signal_peptide->peptide_tox": 43,
+    "peptide_tox->virulence": 1,
+    "peptide_tox->signal_peptide": 11,
+    "pft->peptide_tox": 1,
+    "pft->signal_peptide": 4,
+    "signal_peptide->pft": 3,
+    "virulence->peptide_tox": 1
+  },
+  "n_test": {
+    "pft": 99,
+    "virulence": 274,
+    "peptide_tox": 1126,
+    "signal_peptide": 271
+  },
+  "method": "mmseqs",
+  "params": {
+    "identity": 0.3,
+    "coverage": 0.5,
+    "cov_mode": 1
+  }
+}

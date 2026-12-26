@@ -1,0 +1,30 @@
+{
+  "args": {
+    "model_id": "facebook/esm2_t30_150M_UR50D",
+    "dataset": "signal_peptide",
+    "data_dir": "data/splits",
+    "output_dir": "results_seed2/esm2_150m/signal_peptide",
+    "max_length": 1022,
+    "epochs": 10,
+    "batch_size": 16,
+    "grad_accum": 2,
+    "lr": 1e-05,
+    "weight_decay": 0.01,
+    "patience": 3,
+    "seed": 2,
+    "freeze_layers": 0,
+    "no_gradient_checkpointing": false,
+    "extract_embeddings": false,
+    "embed_batch_size": 16,
+    "num_workers": 2
+  },
+  "split_sha256": {
+    "signal_peptide/train.csv": "0e5916cacefbbdead344004a17939e476bf641491fe9aafc1e6fa31b66922c2a",
+    "signal_peptide/val.csv": "577609db0216330f813965075cb34fa1c33f1968fcbaa5f57b2cadd69a03605f",
+    "signal_peptide/test.csv": "26d5cb1a808f68d0866f4475d6ae5c45c1f3ac0ec31eeb3e7e0e9d54fbbf9129"
+  },
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.6",
+  "python": "3.10.22",
+  "cuda": true
+}

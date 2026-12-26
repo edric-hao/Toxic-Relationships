@@ -1,0 +1,32 @@
+{
+  "n_positives": 3681,
+  "n_matched": 2962,
+  "n_unmatched": 719,
+  "fallback_levels": {
+    "strain": 2584,
+    "genus": 261,
+    "species": 117
+  },
+  "negative_categories": {
+    "metabolic_enzyme": 2572,
+    "ribosomal_or_dna_repair": 323,
+    "ribosomal_or_dna_repair+metabolic_enzyme": 67
+  },
+  "pools_hitting_cap": [
+    "286",
+    "562",
+    "28901",
+    "1280",
+    "1279",
+    "1301",
+    "1386",
+    "1763",
+    "629",
+    "590",
+    "59201",
+    "1485"
+  ],
+  "pool_cap": 4000,
+  "moonlighting_negatives_removed": 76,
+  "ncbi_lineage_failures": 0
+}

@@ -1,0 +1,30 @@
+{
+  "flagged_per_split": {
+    "train": 14,
+    "val": 0,
+    "test": 3
+  },
+  "models": {
+    "esm2_650m": {
+      "layer": 33,
+      "full": {
+        "n_train": 5748,
+        "n_test": 1126,
+        "mm_auroc": 0.8986197270471464,
+        "lr_auroc": 0.9541524503722084
+      },
+      "test_drop": {
+        "n_train": 5748,
+        "n_test": 1123,
+        "mm_auroc": 0.898556195516812,
+        "lr_auroc": 0.9544364881693649
+      },
+      "train_test_drop": {
+        "n_train": 5734,
+        "n_test": 1123,
+        "mm_auroc": 0.8986962951432128,
+        "lr_auroc": 0.9557985678704857
+      }
+    }
+  }
+}

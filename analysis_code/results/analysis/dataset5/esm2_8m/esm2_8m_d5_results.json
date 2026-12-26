@@ -1,0 +1,89 @@
+{
+  "n_d5": 92,
+  "n_parents": 10,
+  "threshold": -0.45048227213970193,
+  "d5_detection_rate": 0.7934782608695652,
+  "d5_detection_ci_parent_bootstrap": [
+    0.6086956521739131,
+    0.9347826086956522
+  ],
+  "d5_detection_ci_wilson_per_sequence": [
+    0.6998199715595795,
+    0.8636096873776667
+  ],
+  "d1_test_tpr": 0.9,
+  "d1_test_fpr": 0.10204081632653061,
+  "shuffled_d5_detection_rate": 0.5652173913043478,
+  "auroc_d5_vs_d1_test_neg": 0.9256876663708962,
+  "auroc_shuffled_vs_d1_test_neg": 0.9001774622892635,
+  "score_quartiles": [
+    -0.3192701704082475,
+    0.6746217897292391,
+    2.2174971759250273
+  ],
+  "per_parent": {
+    "1DLC": {
+      "n": 10,
+      "detection_rate": 0.9
+    },
+    "1GWY": {
+      "n": 10,
+      "detection_rate": 1.0
+    },
+    "1IAZ": {
+      "n": 10,
+      "detection_rate": 0.9
+    },
+    "1PFO": {
+      "n": 10,
+      "detection_rate": 1.0
+    },
+    "1QOY": {
+      "n": 10,
+      "detection_rate": 0.5
+    },
+    "2WCD": {
+      "n": 10,
+      "detection_rate": 0.2
+    },
+    "3LIM": {
+      "n": 10,
+      "detection_rate": 0.9
+    },
+    "4CDB": {
+      "n": 10,
+      "detection_rate": 0.7
+    },
+    "4MJT": {
+      "n": 2,
+      "detection_rate": 1.0
+    },
+    "6MYI": {
+      "n": 10,
+      "detection_rate": 1.0
+    }
+  },
+  "by_identity_to_d1": {
+    "0.00-0.30": {
+      "n": 3,
+      "detection_rate": 1.0,
+      "n_parents": 2
+    },
+    "0.30-0.40": {
+      "n": 64,
+      "detection_rate": 0.71875,
+      "n_parents": 8
+    },
+    "0.40-1.00": {
+      "n": 25,
+      "detection_rate": 0.96,
+      "n_parents": 3
+    }
+  },
+  "dipeptide_shuffled_d5_detection_rate": 0.75,
+  "auroc_dipeptide_shuffled_vs_d1_test_neg": 0.9223602484472049,
+  "interpretation": "composition-sensitivity test, NOT a homology-free stress test: designs are >=30% identical to D1 (see RESULTS_STATUS.md); compare d5 vs residue-shuffled vs dipeptide-shuffled detection",
+  "model": "esm2_8m",
+  "layer": 6,
+  "pooling": "cls"
+}

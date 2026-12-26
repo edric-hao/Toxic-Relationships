@@ -1,0 +1,7 @@
+{
+  "test_roc_auc": 1.0,
+  "test_mcc": 1.0,
+  "test_accuracy": 1.0,
+  "best_val_roc_auc": 0.9995102040816327,
+  "n_test": 271
+}

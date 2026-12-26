@@ -1,0 +1,9 @@
+{
+  "tm_predictor": "kyte_doolittle_fallback",
+  "n_positives_with_tm_prediction": 793,
+  "n_matched_pairs": 660,
+  "n_positives_unmatched_dropped": 133,
+  "n_pairs_length_relaxed_to_25pct": 0,
+  "n_pairs_tm_bin_off_by_one": 288,
+  "relax_length_enabled": false
+}

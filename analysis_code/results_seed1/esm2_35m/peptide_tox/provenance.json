@@ -1,0 +1,30 @@
+{
+  "args": {
+    "model_id": "facebook/esm2_t12_35M_UR50D",
+    "dataset": "peptide_tox",
+    "data_dir": "data/splits",
+    "output_dir": "results_seed1/esm2_35m/peptide_tox",
+    "max_length": 1022,
+    "epochs": 10,
+    "batch_size": 32,
+    "grad_accum": 1,
+    "lr": 1e-05,
+    "weight_decay": 0.01,
+    "patience": 3,
+    "seed": 1,
+    "freeze_layers": 0,
+    "no_gradient_checkpointing": false,
+    "extract_embeddings": false,
+    "embed_batch_size": 16,
+    "num_workers": 2
+  },
+  "split_sha256": {
+    "peptide_tox/train.csv": "5b092a9c14db238bb046e5495bb8958d2d5ea3debcda544e3e025d33f903c8ae",
+    "peptide_tox/val.csv": "eedde2682c2e5444ae6214fa0854ed71a47f23ac1300935d6a33095ebbae10d6",
+    "peptide_tox/test.csv": "86f4e3761dae3c04d5878041c6a5f0cfcd5b289fe8bc349ad99508f38ad829eb"
+  },
+  "torch": "2.10.0+cu128",
+  "transformers": "5.19.0",
+  "python": "3.10.20",
+  "cuda": true
+}
