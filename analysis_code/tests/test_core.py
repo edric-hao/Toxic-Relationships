@@ -137,29 +137,29 @@ class TestBlast(unittest.TestCase):
 
 
 class TestLeakageAudit(unittest.TestCase):
-    def test_analyse_assigns_pairs_and_within(self):
+    def test_analyze_assigns_pairs_and_within(self):
         a12 = mod("12_cross_dataset_leakage")
         rows = [dict(ds="pft", split="train", idx=0, seq="x"), dict(ds="pft", split="test", idx=0, seq="x"),
                 dict(ds="virulence", split="test", idx=3, seq="x"), dict(ds="virulence", split="val", idx=1, seq="x"),
                 dict(ds="peptide_tox", split="test", idx=5, seq="x")]
-        rep, excl = a12.analyse(rows, [[0, 1, 2], [3, 4]])
+        rep, excl = a12.analyze(rows, [[0, 1, 2], [3, 4]])
         self.assertEqual(rep["within_dataset_test_rows_similar_to_train_or_val"].get("pft"), 1)
         self.assertEqual(excl["pft->virulence"], [3])
         self.assertNotIn("virulence->peptide_tox", excl or {})  # val rows never create cross-task exclusions
         self.assertEqual(excl.get("virulence->peptide_tox"), None)
 
-    def test_summarise_identity_bins(self):
+    def test_summarize_identity_bins(self):
         a5 = mod("eval_dataset5")
         rng = np.random.default_rng(0)
         s_d5 = np.r_[rng.normal(2, .1, 6), rng.normal(-2, .1, 6)]
         ident = np.r_[np.full(6, 0.2), np.full(6, 0.45)]
         parents = np.array(list("AABBCC") + list("DDEEFF"))
-        r = a5.summarise(s_d5, parents, rng.normal(2, 1, 20), rng.normal(-2, 1, 20), rng.normal(-2, 1, 20), 0.0,
+        r = a5.summarize(s_d5, parents, rng.normal(2, 1, 20), rng.normal(-2, 1, 20), rng.normal(-2, 1, 20), 0.0,
                          n_boot=50, identity=ident)
         self.assertEqual(r["by_identity_to_d1"]["0.00-0.30"]["detection_rate"], 1.0)
         self.assertEqual(r["by_identity_to_d1"]["0.40-1.00"]["detection_rate"], 0.0)
         self.assertIsNone(r["by_identity_to_d1"]["0.30-0.40"]["detection_rate"])
-        self.assertNotIn("by_identity_to_d1", a5.summarise(s_d5, parents, rng.normal(2, 1, 20), rng.normal(-2, 1, 20),
+        self.assertNotIn("by_identity_to_d1", a5.summarize(s_d5, parents, rng.normal(2, 1, 20), rng.normal(-2, 1, 20),
                                                            rng.normal(-2, 1, 20), 0.0, n_boot=50))
 
     def test_kmer_groups(self):
@@ -210,7 +210,7 @@ class TestD5(unittest.TestCase):
     def test_eval_summary(self):
         ev = mod("eval_dataset5")
         rng = np.random.default_rng(0)
-        r = ev.summarise(rng.normal(2, 1, 60), np.repeat(list("ABCDEF"), 10), rng.normal(2, 1, 80), rng.normal(-2, 1, 80),
+        r = ev.summarize(rng.normal(2, 1, 60), np.repeat(list("ABCDEF"), 10), rng.normal(2, 1, 80), rng.normal(-2, 1, 80),
                          rng.normal(-2, 1, 60), 0.0, 200)
         self.assertGreater(r["d5_detection_rate"], 0.9)
         self.assertLess(r["shuffled_d5_detection_rate"], 0.1)

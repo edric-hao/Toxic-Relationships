@@ -38,7 +38,7 @@ def parent_bootstrap_rate(detected, parents, n_boot, rng):
 ID_BINS = [(0.0, 0.30), (0.30, 0.40), (0.40, 1.01)]
 
 
-def summarise(s_d5, parents, s_pos, s_neg, s_shuf, thr, n_boot=2000, seed=0, identity=None):
+def summarize(s_d5, parents, s_pos, s_neg, s_shuf, thr, n_boot=2000, seed=0, identity=None):
     """Pure-numpy summary (unit-tested). All score arrays are projections on the same unit direction.
     identity (optional): max identity of each D5 design to any D1 sequence -> detection rate per identity bin."""
     rng = np.random.default_rng(seed)
@@ -129,7 +129,7 @@ def main():
         check_embeddings_match(e1, d1_test, f"{m}/pft/test")
         y1 = np.asarray(e1["labels"]).astype(int)
         s1 = e1["cls"][:, layer, :].astype(np.float64) @ d
-        res = summarise(e5["cls"][:, layer, :].astype(np.float64) @ d, d5["parent_pdb"].to_numpy(),
+        res = summarize(e5["cls"][:, layer, :].astype(np.float64) @ d, d5["parent_pdb"].to_numpy(),
                         s1[y1 == 1], s1[y1 == 0], es["cls"][:, layer, :].astype(np.float64) @ d,
                         thr, a.n_boot, a.seed,
                         identity=d5["max_identity_d1"].to_numpy() if "max_identity_d1" in d5 else None)

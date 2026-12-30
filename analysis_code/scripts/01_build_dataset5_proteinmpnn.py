@@ -14,7 +14,7 @@ Design:
   4. Novelty: a design is kept only if blastp finds (a) no UniProt-toxin hit at e<=evalue and (b) no hit with
               identity >= max-identity against ANY D1 sequence (train+val+test), since D5 is evaluated with
               probes trained on D1 and every D1 sequence is "known" to the pipeline.
-  5. Fold   : ESMFold; keep mean pLDDT >= min-plddt AND TM-score (normalised by PARENT length) >= min-tm.
+  5. Fold   : ESMFold; keep mean pLDDT >= min-plddt AND TM-score (normalized by PARENT length) >= min-tm.
               (TM-score of a low-confidence prediction is meaningless, hence the pLDDT gate.)
   6. Balance: at most --max-per-parent designs per parent (highest pLDDT first) so one parent cannot dominate;
               parent identity (global NW) and parent-level metadata are recorded.  Evaluation is parent-clustered.

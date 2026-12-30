@@ -37,7 +37,7 @@ for m in SZ:
     w('')
 
 w('## 2. Direction geometry: exact permutation test over all 3-task subsets (one-sided p; layers with p<=0.05 / layers tested; min p and its layer; median p; mean |cos| harm-harm / harm-control / control-control at the min-p layer)\n')
-VN = {'raw': 'raw', 'whitened': 'whitened', 'resid': 'residualised', 'lr': 'LR'}
+VN = {'raw': 'raw', 'whitened': 'whitened', 'resid': 'residualized', 'lr': 'LR'}
 for hom, lab in [(False, 'original D3'), (True, 'homology-aware D3')]:
     w(f'### {lab}')
     w('| size | variant | sig layers | min p (layer) | median p | harm-harm | harm-control | control-control |\n|---|---|---|---|---|---|---|---|')

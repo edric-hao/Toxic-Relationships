@@ -153,7 +153,7 @@ def step1(raw_dir, out_dir):
 
 def step2(raw_dir, out_dir):
     """Write the frozen D3 splits.  The split CSVs deliberately contain NO BLAST-derived columns: BLAST stratification
-    (identity bins, nearest-neighbour label) is computed at analysis time by scripts/annotate_d3_blast.py into a
+    (identity bins, nearest-neighbor label) is computed at analysis time by scripts/annotate_d3_blast.py into a
     side file so that nothing label-derived from the training set is stored inside a split file."""
     os.makedirs(out_dir, exist_ok=True)
     cols = {"train": ["id", "sequence", "label"], "val": ["id", "sequence", "label"],

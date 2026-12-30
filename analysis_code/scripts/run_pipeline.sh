@@ -2,7 +2,7 @@
 # =============================================================================
 # Analysis pipeline: controls and splits, embeddings, probes, geometry, transfer, baselines,
 # fine-tuning, D5 and the rank-one ablation. Resumable: a step is skipped when its output exists.
-#   MODELS="esm2_8m esm2_35m esm2_150m esm2_650m"   STAGES="build embed analyse seeds finetune d5 causal"
+#   MODELS="esm2_8m esm2_35m esm2_150m esm2_650m"   STAGES="build embed analyze seeds finetune d5 causal"
 #   bash scripts/run_pipeline.sh
 # Prerequisites: pip install -r requirements.txt, bash scripts/install_biotools.sh (MMseqs2 and BLAST+),
 #                data/splits in place (verify with scripts/verify_data.py).
@@ -11,7 +11,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 PY=${PY:-python}
 MODELS=${MODELS:-"esm2_8m esm2_35m esm2_150m esm2_650m"}
-STAGES=${STAGES:-"build embed analyse seeds finetune d5 causal"}
+STAGES=${STAGES:-"build embed analyze seeds finetune d5 causal"}
 declare -A HF=( [esm2_8m]=facebook/esm2_t6_8M_UR50D [esm2_35m]=facebook/esm2_t12_35M_UR50D
                 [esm2_150m]=facebook/esm2_t30_150M_UR50D [esm2_650m]=facebook/esm2_t33_650M_UR50D )
 declare -A EBS=( [esm2_8m]=64 [esm2_35m]=64 [esm2_150m]=32 [esm2_650m]=8 )
@@ -45,17 +45,17 @@ fi
 
 HARM3=(pft virulence peptide_tox)              # main analysis uses the official D3 ...
 HARMH=(pft virulence peptide_tox_hom)          # ... and a second run swaps in the homology-aware D3h split
-# peptide_tox and peptide_tox_hom share sequences and are never analysed together.
+# peptide_tox and peptide_tox_hom share sequences and are never analyzed together.
 
-if has analyse; then
+if has analyze; then
   for M in $MODELS; do for P in mean cls; do
-    log "analyse $M $P (official D3)"
+    log "analyze $M $P (official D3)"
     # defaults match the reported settings: 50 geometry resamples, 300 probe and transfer resamples, 3000 cosine-null draws (HOM_CLS=0 skips the CLS runs on D3h)
     BG="--n-boot ${NBOOT_GEO:-50}"; BS="--n-boot ${NBOOT_STATS:-300} --n-null ${NNULL:-3000}"
     $PY scripts/17_direction_geometry.py --model $M --pooling $P --tasks "${HARM3[@]}" "${CTRL[@]}" --harm "${HARM3[@]}" --output-dir $R/geometry/$M $BG
     $PY scripts/18_probe_stats.py    --model $M --pooling $P --tasks "${HARM3[@]}" "${CTRL[@]}" --harm "${HARM3[@]}" --output-dir $R/stats/$M $BS
     if [ "$P" = mean ] || [ "${HOM_CLS:-1}" = 1 ]; then
-    log "analyse $M $P (homology-aware D3)"
+    log "analyze $M $P (homology-aware D3)"
     $PY scripts/17_direction_geometry.py --model $M --pooling $P --tasks "${HARMH[@]}" "${CTRL[@]}" --harm "${HARMH[@]}" --output-dir $R/geometry_hom/$M $BG
     $PY scripts/18_probe_stats.py    --model $M --pooling $P --tasks "${HARMH[@]}" "${CTRL[@]}" --harm "${HARMH[@]}" --output-dir $R/stats_hom/$M $BS
     fi

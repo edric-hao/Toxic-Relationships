@@ -66,7 +66,7 @@ def gsum(m,pool='mean',hom=False,variants=('raw','whitened','resid','lr')):
         res[v]=dict(sig=sum(p<=0.05 for _,p,_ in ps),n=n,minp=mn[1],minl=mn[0],med=st.median([p for _,p,_ in ps]),
                     hh=mn[2]['harm_harm_abs'],hc=mn[2]['harm_control_abs'],cc=mn[2]['control_control_abs'])
     return res
-VN={'raw':'Raw','whitened':'Whitened','resid':'Residualised','lr':'LR'}
+VN={'raw':'Raw','whitened':'Whitened','resid':'Residualized','lr':'LR'}
 def geomtable(pool='mean',hom=False,ms=SZ):
     rows=[]
     for m in ms:

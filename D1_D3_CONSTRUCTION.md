@@ -49,5 +49,5 @@ provenance, MANIFEST.sha256). Nothing below is from memory.
 
 ## Not recoverable from the files
 * D4: the origin and clustering of the original source table (the identifier column suggests UniProt).
-* The CD-HIT / mmseqs2 cluster counts at each step, and the TCDB quality-filter header list (in the script, not summarised here).
+* The CD-HIT / mmseqs2 cluster counts at each step, and the TCDB quality-filter header list (in the script, not summarized here).
 * Not a UniProt query for D1 positives: they come from the TCDB flat file.

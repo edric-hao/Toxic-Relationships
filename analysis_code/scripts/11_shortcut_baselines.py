@@ -1,5 +1,5 @@
 """
-Non-PLM shortcut baselines, trained on TRAIN only (same data the probes see), regularisation chosen on VAL,
+Non-PLM shortcut baselines, trained on TRAIN only (same data the probes see), regularization chosen on VAL,
 evaluated once on TEST with bootstrap 95% CIs.
 
   length       : logistic regression on log(length)
@@ -7,7 +7,7 @@ evaluated once on TEST with bootstrap 95% CIs.
   composition  : LR on 20-aa frequencies
   first30      : LR on aa frequencies of the first 30 residues
   dipeptide    : LR on 400 dipeptide frequencies
-  comp_resid   : composition residualised on log(length) (coefficients from TRAIN) -> LR
+  comp_resid   : composition residualized on log(length) (coefficients from TRAIN) -> LR
 
 Also reports the point-biserial length-label correlation and class-wise mean lengths (train).
     python scripts/11_shortcut_baselines.py

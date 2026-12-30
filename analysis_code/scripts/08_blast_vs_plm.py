@@ -1,7 +1,7 @@
 """
 PLM vs BLAST on the D3 (peptide_tox) test set, overall and per BLAST-identity bin.
 
-BLAST score  = nearest-neighbour vote:  +qident if the best hit is toxic, -qident if non-toxic, 0 if no hit
+BLAST score  = nearest-neighbor vote:  +qident if the best hit is toxic, -qident if non-toxic, 0 if no hit
                (both classes of hit carry information).
 PLM scores   = MM-probe score at the VAL-selected layer (fine-tuned and pretrained backbones) and the fine-tuned
                classifier probability (results/<model>/peptide_tox/test_predictions.csv).

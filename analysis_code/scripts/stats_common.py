@@ -121,7 +121,7 @@ AA = "ACDEFGHIKLMNPQRSTVWY"
 
 
 def nuisance_features(seqs):
-    """Length (log) + 20 amino-acid fractions: the covariates regressed out in the 'residualised' geometry."""
+    """Length (log) + 20 amino-acid fractions: the covariates regressed out in the 'residualized' geometry."""
     out = np.zeros((len(seqs), 21))
     for i, s in enumerate(seqs):
         L = max(len(s), 1)

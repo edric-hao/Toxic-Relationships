@@ -111,7 +111,7 @@ def within_rows(rows, groups):
     return {ds: sorted(within.get(ds, ())) for ds in DATASETS}
 
 
-def analyse(rows, groups):
+def analyze(rows, groups):
     """Return (report dict, exclusions dict)."""
     within, excl = _collect(rows, groups)
     n_test = {ds: sum(1 for r in rows if r["ds"] == ds and r["split"] == "test") for ds in DATASETS}
@@ -136,7 +136,7 @@ def main():
     rows = load_rows(a.data_dir)
     groups = (groups_from_mmseqs(rows, a.identity, a.threads) if a.method == "mmseqs"
               else groups_from_kmers(rows, a.kmer, a.kmer_frac))
-    report, excl = analyse(rows, groups)
+    report, excl = analyze(rows, groups)
     report["method"] = a.method
     report["params"] = ({"identity": a.identity, "coverage": 0.5, "cov_mode": 1} if a.method == "mmseqs"
                         else {"k": a.kmer, "frac": a.kmer_frac})

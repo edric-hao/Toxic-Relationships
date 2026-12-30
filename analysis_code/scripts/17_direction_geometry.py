@@ -5,9 +5,9 @@ Calibrated direction geometry (answers: control too weak / cosine confounded / n
 For one model (pretrained backbone, shared coordinates) and every layer, compute pairwise cosines between task directions
 for several DIRECTION VARIANTS:
   raw        mass-mean (class means)
-  whitened   centred + ridge-whitened with pooled-train statistics of ALL tasks (removes shared high-variance axes)
+  whitened   centered + ridge-whitened with pooled-train statistics of ALL tasks (removes shared high-variance axes)
   resid      mass-mean after regressing out log-length and amino-acid composition (nuisance-matched geometry)
-  lr         standardised logistic-regression weight vector (mapped back to feature space)
+  lr         standardized logistic-regression weight vector (mapped back to feature space)
 and compare, per variant:
   * harm-harm  vs  harm-control  vs  CONTROL-CONTROL |cos|   (control-control is the reference the paper lacked)
   * an EXACT permutation test over all |H|-subsets of the tasks: is the harm set more mutually aligned than a random
@@ -40,7 +40,7 @@ def lr_dir(X, y, C=1.0):
 
 
 class LayerGeometry:
-    """Holds the per-layer transforms (whitener, residualiser) fit on pooled train rows of all tasks."""
+    """Holds the per-layer transforms (whitener, residualizer) fit on pooled train rows of all tasks."""
 
     def __init__(self, tasks, layer, ridge, nuis):
         self.layer, self.tasks = layer, tasks
@@ -66,7 +66,7 @@ class LayerGeometry:
         raise ValueError(variant)
 
 
-def summarise(cos, names, harm):
+def summarize(cos, names, harm):
     A = np.abs(cos)
     hi = [names.index(h) for h in harm if h in names]
     ci = [i for i in range(len(names)) if i not in hi]
@@ -135,7 +135,7 @@ def main():
         for v in VARIANTS:
             dirs = [geo.direction(t, np.arange(len(t.y["train"])), v) for t in tasks]
             cos = cosine_matrix(dirs)
-            rec[v] = {"cos": cos.tolist(), **summarise(cos, names, a.harm)}
+            rec[v] = {"cos": cos.tolist(), **summarize(cos, names, a.harm)}
             if layer in boot_layers or layer == layers[-1]:
                 ceil = {t.name: split_half_ceiling(t, geo, v, groups[t.name], rng) for t in tasks}
                 rec[v]["self_ceiling"] = ceil
@@ -143,7 +143,7 @@ def main():
                 stats = {"harm_harm_abs": [], "harm_control_abs": [], "control_control_abs": [], "perm_stat": []}
                 for _ in range(a.n_boot):
                     bd = [geo.direction(t, cluster_resample(groups[t.name], rng), v) for t in tasks]
-                    s = summarise(cosine_matrix(bd), names, a.harm)
+                    s = summarize(cosine_matrix(bd), names, a.harm)
                     for k in ("harm_harm_abs", "harm_control_abs", "control_control_abs"):
                         stats[k].append(s[k])
                     if "permutation" in s:

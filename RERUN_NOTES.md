@@ -19,7 +19,7 @@ LaTeX table bodies for the same numbers are in paper_tables/out/*.tex (script: p
   C1: 0.886 / 0.907 / 0.946 / 0.967.
 * Fine-tuned D4 AUROC is 1.000 at every size (SD at most 0.0003 over 5 seeds).
 * D4 baselines on the new test set (test AUROC): length 0.444, composition 0.835, first 30 residues 0.973, dipeptide 0.858. C1: length 0.521, composition 0.777, first 30 residues 0.730, dipeptide 0.812. D4 and C1 are exceptions to the composition rule below: composition is well below the PLM probe there.
-* Geometry: no shared harm direction at any size, with two exceptions that must be stated. (1) The LR variant at 8M has 1 of 6 layers with p<=0.05 (layer 1, p = 0.012, the smallest p the exact test can give with 84 triples); it does not appear at 35M, 150M or 650M and is uncorrected over variants x layers. (2) The nuisance-residualised variant at 650M has 4 of 33 layers with p<=0.05 (min p = 0.024 at L9), exploratory and uncorrected. All other layers and variants have p >= 0.07.
+* Geometry: no shared harm direction at any size, with two exceptions that must be stated. (1) The LR variant at 8M has 1 of 6 layers with p<=0.05 (layer 1, p = 0.012, the smallest p the exact test can give with 84 triples); it does not appear at 35M, 150M or 650M and is uncorrected over variants x layers. (2) The nuisance-residualized variant at 650M has 4 of 33 layers with p<=0.05 (min p = 0.024 at L9), exploratory and uncorrected. All other layers and variants have p >= 0.07.
 * Transfer: no harm->harm pair survives Holm at any size. The surviving pairs (Holm p<0.05, all at the Holm floor 0.036) are only the secretion ones: D4->C1 and C1->D4 at 8M, 35M and 150M, C1->C2 at 150M, and only C1->D4 at 650M.
 * Rank-1 ablation (reduced protocol, all four sizes): mean own-direction drop 0.0027 / 0.0021 / 0.0008 / 0.0015 (8M / 35M / 150M / 650M), maximum single drop 0.019, 0 of 36 cells above 0.02 at every size.
 * Baselines: amino-acid composition is within about 0.05 AUROC of the PLM probe on D2, D3, C2, C3; D1 remains the exception. Check section 5 for exact values.
@@ -60,7 +60,7 @@ LaTeX table bodies for the same numbers are in paper_tables/out/*.tex (script: p
 * analysis_code/logs_d4_rerun has the logs of the rerun.
 
 ## CAVEATS ON THE FINDINGS
-* Geometry: the residualised 650M alignment is exploratory (4 variants x layers, uncorrected).
+* Geometry: the residualized 650M alignment is exploratory (4 variants x layers, uncorrected).
 * Transfer: Holm floor 0.036 (2000 null permutations, 72 pairs): significant pairs cannot be ranked against each other.
 * c_hormone has only 71 test sequences (wide CIs).
 * The 48 unmatched C5 and 814 unmatched D3 negatives could not be checked against UniProt.

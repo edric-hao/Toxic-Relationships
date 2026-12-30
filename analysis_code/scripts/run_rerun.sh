@@ -49,7 +49,7 @@ log "4. CAPTP-derived rows keyword check (needs network; best effort)"
 $PY scripts/23_captp_keyword_check.py || echo "CAPTP check failed, see message above"
 
 log "5. embeddings, probes, geometry, transfer and baselines (all tasks, all sizes)"
-MODELS="$MODELS" STAGES="embed analyse" bash scripts/run_pipeline.sh
+MODELS="$MODELS" STAGES="embed analyze" bash scripts/run_pipeline.sh
 
 log "6. fine-tuning D4: seed 42 into results/, then seeds 1 to 4"
 for M in $MODELS; do

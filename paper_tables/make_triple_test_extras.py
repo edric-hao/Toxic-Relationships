@@ -23,7 +23,7 @@ GEO = os.path.join(HERE, '..', 'analysis_code', 'results', 'analysis', 'geometry
 OUT = os.path.join(HERE, 'out'); os.makedirs(OUT, exist_ok=True)
 SZ = ['8m', '35m', '150m', '650m']; MS = {'8m': '8M', '35m': '35M', '150m': '150M', '650m': '650M'}
 WIDTH = {'8m': 320, '35m': 480, '150m': 640, '650m': 1280}
-EST = [('raw', 'Raw'), ('whitened', 'Whitened'), ('resid', 'Residualised'), ('lr', 'LR')]
+EST = [('raw', 'Raw'), ('whitened', 'Whitened'), ('resid', 'Residualized'), ('lr', 'LR')]
 SHIFTS = [0, 0.5, 1, 1.5, 2, 3, 4]
 EPS = 1e-12
 

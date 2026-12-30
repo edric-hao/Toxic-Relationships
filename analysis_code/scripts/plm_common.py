@@ -39,7 +39,7 @@ def unit(v):
     v = np.asarray(v, dtype=np.float64)
     n = np.linalg.norm(v)
     if not np.isfinite(n) or n < 1e-12:
-        raise ValueError("cannot normalise a (near-)zero vector")
+        raise ValueError("cannot normalize a (near-)zero vector")
     return v / n
 
 
@@ -101,7 +101,7 @@ class MMProbe:
 
 
 class LRProbe:
-    """Standardised L2 logistic regression (C=1, no class weights; AUROC is the primary metric)."""
+    """Standardized L2 logistic regression (C=1, no class weights; AUROC is the primary metric)."""
 
     def __init__(self, C=1.0, max_iter=1000):
         self.scaler = StandardScaler()

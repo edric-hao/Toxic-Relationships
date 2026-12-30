@@ -13,7 +13,7 @@ Scripts for the analyses reported in the paper. Run from `analysis_code/` after 
 | `17_direction_geometry.py` | Direction estimators, cosine summaries and the harm-triple permutation test |
 | `18_probe_stats.py` | Probe intervals, signed zero-shot transfer with the permutation null, Holm and BH |
 | `19_baselines.py`, `11_shortcut_baselines.py` | Length, composition, first-30 and dipeptide baselines, identity-stratified |
-| `08_blast_vs_plm.py`, `annotate_d3_blast.py` | Nearest-neighbour BLAST baseline on D3 |
+| `08_blast_vs_plm.py`, `annotate_d3_blast.py` | Nearest-neighbor BLAST baseline on D3 |
 | `12_cross_dataset_leakage.py` | MMseqs2 and 5-mer homology audits |
 | `01_build_dataset5_proteinmpnn.py`, `eval_dataset5.py`, `d5_helpers.py` | D5 design set and its evaluation with shuffled controls |
 | `21_rank_one_ablation.py` | Rank-one ablation (one layer at two-thirds depth, 10 null draws) |
@@ -21,7 +21,7 @@ Scripts for the analyses reported in the paper. Run from `analysis_code/` after 
 | `23_captp_keyword_check.py`, `25_d3_keyword_sensitivity.py` | UniProt keyword check of CAPTP-derived negatives and its effect on D3 |
 | `14_seed_variance.py` | Mean and standard deviation over five fine-tuning seeds |
 
-`run_rerun.sh` redoes every D4- and C1-dependent stage (see `RERUN_README.md`). `run_pipeline.sh` chains the stages (`STAGES="build embed analyse seeds finetune d5 causal"`, resumable). Shared code is in `plm_common.py`, `embed_utils.py` and `stats_common.py`.
+`run_rerun.sh` redoes every D4- and C1-dependent stage (see `RERUN_README.md`). `run_pipeline.sh` chains the stages (`STAGES="build embed analyze seeds finetune d5 causal"`, resumable). Shared code is in `plm_common.py`, `embed_utils.py` and `stats_common.py`.
 
 ## Tests
 ```

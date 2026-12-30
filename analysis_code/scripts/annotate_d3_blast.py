@@ -1,5 +1,5 @@
 """
-BLAST nearest-neighbour annotation of the D3 (peptide_tox) TEST set, written to a SEPARATE file so the split
+BLAST nearest-neighbor annotation of the D3 (peptide_tox) TEST set, written to a SEPARATE file so the split
 CSVs used for training/evaluation never change.
 
 Reference DB = train + val (the full official CAPTP training data). This is conservative for the PLM-vs-BLAST

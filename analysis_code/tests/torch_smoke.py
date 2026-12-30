@@ -1,5 +1,5 @@
 """
-Torch-dependent smoke tests on a tiny randomly initialised ESM-2 (CPU, about one minute). Requires torch and transformers.
+Torch-dependent smoke tests on a tiny randomly initialized ESM-2 (CPU, about one minute). Requires torch and transformers.
 Run with `python tests/torch_smoke.py`.
 
 Checks
